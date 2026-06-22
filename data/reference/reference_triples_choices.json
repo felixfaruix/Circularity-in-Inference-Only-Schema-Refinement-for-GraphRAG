@@ -1,0 +1,21 @@
+{
+  "extractor_model_id": "gemini-3.1-pro-preview",
+  "vertex_location": "global",
+  "temperature": 0.0,
+  "thinking_budget": 8192,
+  "prompt_sha256": "348e2ac587398eb0ceb278612e71294b34510116b587d6313d257f79299e3422",
+  "structured_output": "Pydantic JSON schema passed to Vertex response_json_schema",
+  "source": "full gold supporting paragraphs from record.context",
+  "model_output": "raw triples with local case, passage, and sentence indices only",
+  "provenance_attachment": "question ids, passage ids, and source sentence text are attached by code after parsing",
+  "r_path_rule": "in_r_path when source_sentence_index_zero_based is in the supporting fact index set",
+  "normalization": "deferred to matching; raw triples stored here",
+  "extraction_batch_size": 1,
+  "extraction_max_workers": 4,
+  "retry_attempts": 5,
+  "retry_base_seconds": 2.0,
+  "retry_max_seconds": 60.0,
+  "checkpoint_path": "runs/reference_triples_checkpoint.json",
+  "faithfulness_sample": "deterministic 10 percent sparse sample for notebook validation",
+  "faithfulness_batch_size": 5
+}

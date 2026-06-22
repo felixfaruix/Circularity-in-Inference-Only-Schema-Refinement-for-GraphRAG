@@ -1,0 +1,436 @@
+[
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": false,
+    "reason": "invalid",
+    "detail": "relation died_from references an unknown class",
+    "prompt_sha256": null
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_entity_class",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  }
+]

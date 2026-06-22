@@ -1,0 +1,18 @@
+{
+  "draw_method": "uniform_random_sample_without_replacement",
+  "draw_order": "sort_ids_after_sampling_for_stable_artifact",
+  "filter_order": [
+    "compositional_open_answer",
+    "closed_book_probe",
+    "fixed_seed_draw"
+  ],
+  "probe_rule": "one_temperature_zero_closed_book_answer_keep_when_exact_match_is_false",
+  "progress_logging": "prints processed count, survivors, elapsed time, average seconds per question, and estimated time to the active stop condition",
+  "exact_match_normalization": [
+    "lowercase",
+    "remove_punctuation",
+    "remove_articles",
+    "collapse_whitespace"
+  ],
+  "fallback_if_survivors_below_size": "raise_error"
+}

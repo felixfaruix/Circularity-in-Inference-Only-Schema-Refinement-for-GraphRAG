@@ -1,0 +1,12 @@
+google-genai
+google-cloud-aiplatform
+langgraph
+langchain-core
+linkml
+linkml-runtime
+numpy
+pandas
+scipy
+matplotlib
+pydantic
+jupyter

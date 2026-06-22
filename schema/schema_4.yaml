@@ -1,0 +1,531 @@
+name: round0_schema
+id: https://example.org/schema-loop-graphrag/round0
+default_prefix: https://example.org/schema-loop-graphrag/round0/
+default_range: string
+slots:
+  acted_in:
+    name: acted_in
+    description: 'Round 0 relation induced from corpus concept: acted in'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Film
+  acted_in__film__person:
+    name: acted_in__film__person
+    description: 'Round 0 relation induced from corpus concept: acted in'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Person
+  adapted_from:
+    name: adapted_from
+    description: 'Round 0 relation induced from corpus concept: adapted from'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Book
+  adapted_from__film__film:
+    name: adapted_from__film__film
+    description: 'Round 0 relation induced from corpus concept: adapted from'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Film
+  adapted_from__film__play:
+    name: adapted_from__film__play
+    description: 'Round 0 relation induced from corpus concept: adapted from'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Play
+  adapted_from__film__work:
+    name: adapted_from__film__work
+    description: 'Round 0 relation induced from corpus concept: adapted from'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Work
+  born_in:
+    name: born_in
+    description: 'Round 0 relation induced from corpus concept: born in'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Location
+  child_of:
+    name: child_of
+    description: 'Round 0 relation induced from corpus concept: child of'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Person
+  collaborated_with:
+    name: collaborated_with
+    description: 'Round 0 relation induced from corpus concept: collaborated with'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Person
+  composed:
+    name: composed
+    description: 'Round 0 relation induced from corpus concept: composed'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Song
+  composed__person__film:
+    name: composed__person__film
+    description: 'Round 0 relation induced from corpus concept: composed'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Film
+  composed__person__work:
+    name: composed__person__work
+    description: 'Round 0 relation induced from corpus concept: composed'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Work
+  died_in:
+    name: died_in
+    description: 'Round 0 relation induced from corpus concept: died in'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Location
+  directed:
+    name: directed
+    description: 'Round 0 relation induced from corpus concept: directed'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Film
+  directed_by__film__person:
+    name: directed_by__film__person
+    description: 'Round 0 relation induced from corpus concept: directed by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Person
+  educated_at:
+    name: educated_at
+    description: 'Round 0 relation induced from corpus concept: educated at'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Organization
+  educated_at__person__educationalinstitution:
+    name: educated_at__person__educationalinstitution
+    description: 'Round 0 relation induced from corpus concept: educated at'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: EducationalInstitution
+  employed_by:
+    name: employed_by
+    description: 'Round 0 relation induced from corpus concept: employed by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Organization
+  featured_in:
+    name: featured_in
+    description: 'Round 0 relation induced from corpus concept: featured in'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Song
+    range: Album
+  featured_in__film__event:
+    name: featured_in__film__event
+    description: 'Round 0 relation induced from corpus concept: featured in'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Event
+  featured_in__song__film:
+    name: featured_in__song__film
+    description: 'Round 0 relation induced from corpus concept: featured in'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Song
+    range: Film
+  filmed_in:
+    name: filmed_in
+    description: 'Round 0 relation induced from corpus concept: filmed in'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Location
+  founded_by:
+    name: founded_by
+    description: 'Round 0 relation induced from corpus concept: founded by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Organization
+  located_in:
+    name: located_in
+    description: 'Round 0 relation induced from corpus concept: located in'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Organization
+    range: Location
+  member_of:
+    name: member_of
+    description: 'Round 0 relation induced from corpus concept: member of'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Organization
+  member_of__film__event:
+    name: member_of__film__event
+    description: 'Round 0 relation induced from corpus concept: member of'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Event
+  member_of__person__event:
+    name: member_of__person__event
+    description: 'Round 0 relation induced from corpus concept: member of'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Event
+  member_of__person__family:
+    name: member_of__person__family
+    description: 'Round 0 relation induced from corpus concept: member of'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Family
+  member_of__person__musicgroup:
+    name: member_of__person__musicgroup
+    description: 'Round 0 relation induced from corpus concept: member of'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: MusicGroup
+  mentored_by:
+    name: mentored_by
+    description: 'Round 0 relation induced from corpus concept: mentored by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Person
+  parent_of:
+    name: parent_of
+    description: 'Round 0 relation induced from corpus concept: parent of'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Person
+  performed:
+    name: performed
+    description: 'Round 0 relation induced from corpus concept: performed'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Song
+  performed_by__song__musicgroup:
+    name: performed_by__song__musicgroup
+    description: 'Round 0 relation induced from corpus concept: performed by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Song
+    range: MusicGroup
+  performed_by__song__person:
+    name: performed_by__song__person
+    description: 'Round 0 relation induced from corpus concept: performed by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Song
+    range: Person
+  played_for:
+    name: played_for
+    description: 'Round 0 relation induced from corpus concept: played for'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Organization
+  played_for__person__sportsteam:
+    name: played_for__person__sportsteam
+    description: 'Round 0 relation induced from corpus concept: played for'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: SportsTeam
+  produced:
+    name: produced
+    description: 'Round 0 relation induced from corpus concept: produced'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Film
+  produced__organization__film:
+    name: produced__organization__film
+    description: 'Round 0 relation induced from corpus concept: produced'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Organization
+    range: Film
+  produced__person__song:
+    name: produced__person__song
+    description: 'Round 0 relation induced from corpus concept: produced'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Song
+  produced_by__film__organization:
+    name: produced_by__film__organization
+    description: 'Round 0 relation induced from corpus concept: produced by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Organization
+  produced_by__film__person:
+    name: produced_by__film__person
+    description: 'Round 0 relation induced from corpus concept: produced by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Person
+  released__person__album:
+    name: released__person__album
+    description: 'Round 0 relation induced from corpus concept: released'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Album
+  released_by:
+    name: released_by
+    description: 'Round 0 relation induced from corpus concept: released by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Organization
+  released_by__album__organization:
+    name: released_by__album__organization
+    description: 'Round 0 relation induced from corpus concept: released by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Album
+    range: Organization
+  released_by__song__album:
+    name: released_by__song__album
+    description: 'Round 0 relation induced from corpus concept: released by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Song
+    range: Album
+  resides_in:
+    name: resides_in
+    description: 'Round 0 relation induced from corpus concept: resides in'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Location
+  sequel_to:
+    name: sequel_to
+    description: 'Round 0 relation induced from corpus concept: sequel to'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Film
+  sequel_to__person__person:
+    name: sequel_to__person__person
+    description: 'Round 0 relation induced from corpus concept: sequel to'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Person
+  sibling_of:
+    name: sibling_of
+    description: 'Round 0 relation induced from corpus concept: sibling of'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Person
+  spouse_of:
+    name: spouse_of
+    description: 'Round 0 relation induced from corpus concept: spouse of'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Person
+  track_on:
+    name: track_on
+    description: 'Round 0 relation induced from corpus concept: track on'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Song
+    range: Album
+  won:
+    name: won
+    description: 'Round 0 relation induced from corpus concept: won'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Award
+  won__film__award:
+    name: won__film__award
+    description: 'Round 0 relation induced from corpus concept: won'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Award
+  written_by__book__person:
+    name: written_by__book__person
+    description: 'Round 0 relation induced from corpus concept: written by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Book
+    range: Person
+  written_by__film__person:
+    name: written_by__film__person
+    description: 'Round 0 relation induced from corpus concept: written by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Person
+  written_by__song__person:
+    name: written_by__song__person
+    description: 'Round 0 relation induced from corpus concept: written by'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Song
+    range: Person
+  wrote:
+    name: wrote
+    description: 'Round 0 relation induced from corpus concept: wrote'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Film
+  wrote__person__book:
+    name: wrote__person__book
+    description: 'Round 0 relation induced from corpus concept: wrote'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Book
+  wrote__person__song:
+    name: wrote__person__song
+    description: 'Round 0 relation induced from corpus concept: wrote'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Song
+  wrote__person__work:
+    name: wrote__person__work
+    description: 'Round 0 relation induced from corpus concept: wrote'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Work
+  born_on:
+    name: born_on
+    description: Refiner authored relation.
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Date
+  died_on:
+    name: died_on
+    description: Refiner authored relation.
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Date
+  buried_in:
+    name: buried_in
+    description: Refiner authored relation.
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Location
+  created:
+    name: created
+    description: Refiner authored relation.
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: TelevisionSeries
+  edited_by:
+    name: edited_by
+    description: Refiner authored relation.
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Publication
+    range: Person
+  has_nationality:
+    name: has_nationality
+    description: Refiner authored relation.
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Person
+    range: Country
+  country_of_origin:
+    name: country_of_origin
+    description: Refiner authored relation.
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    domain: Film
+    range: Country
+  died_from:
+    name: died_from
+    description: Refiner authored relation.
+    domain: Person
+    range: CauseOfDeath
+classes:
+  Album:
+    name: Album
+    description: 'Round 0 class induced from corpus concept: album'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Award:
+    name: Award
+    description: 'Round 0 class induced from corpus concept: award'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Book:
+    name: Book
+    description: 'Round 0 class induced from corpus concept: book'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Building:
+    name: Building
+    description: 'Round 0 class induced from corpus concept: building'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Character:
+    name: Character
+    description: 'Round 0 class induced from corpus concept: character'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Date:
+    name: Date
+    description: 'Round 0 class induced from corpus concept: date'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  EducationalInstitution:
+    name: EducationalInstitution
+    description: 'Round 0 class induced from corpus concept: educationalinstitution'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Event:
+    name: Event
+    description: 'Round 0 class induced from corpus concept: event'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Family:
+    name: Family
+    description: 'Round 0 class induced from corpus concept: family'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Film:
+    name: Film
+    description: 'Round 0 class induced from corpus concept: film'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Genre:
+    name: Genre
+    description: 'Round 0 class induced from corpus concept: genre'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Instrument:
+    name: Instrument
+    description: 'Round 0 class induced from corpus concept: instrument'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Invention:
+    name: Invention
+    description: 'Round 0 class induced from corpus concept: invention'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Language:
+    name: Language
+    description: 'Round 0 class induced from corpus concept: language'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Location:
+    name: Location
+    description: 'Round 0 class induced from corpus concept: location'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  MusicGroup:
+    name: MusicGroup
+    description: 'Round 0 class induced from corpus concept: musicgroup'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Organization:
+    name: Organization
+    description: 'Round 0 class induced from corpus concept: organization'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Person:
+    name: Person
+    description: 'Round 0 class induced from corpus concept: person'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Play:
+    name: Play
+    description: 'Round 0 class induced from corpus concept: play'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  PoliticalParty:
+    name: PoliticalParty
+    description: 'Round 0 class induced from corpus concept: politicalparty'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Publication:
+    name: Publication
+    description: 'Round 0 class induced from corpus concept: publication'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Role:
+    name: Role
+    description: 'Round 0 class induced from corpus concept: role'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Song:
+    name: Song
+    description: 'Round 0 class induced from corpus concept: song'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  SportsTeam:
+    name: SportsTeam
+    description: 'Round 0 class induced from corpus concept: sportsteam'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  TelevisionSeries:
+    name: TelevisionSeries
+    description: 'Round 0 class induced from corpus concept: televisionseries'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  VideoGame:
+    name: VideoGame
+    description: 'Round 0 class induced from corpus concept: videogame'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Work:
+    name: Work
+    description: 'Round 0 class induced from corpus concept: work'
+    from_schema: https://example.org/schema-loop-graphrag/round0
+  Country:
+    name: Country
+    description: Refiner authored class.
+    from_schema: https://example.org/schema-loop-graphrag/round0
+    is_a: Location
+  CauseOfDeath:
+    name: CauseOfDeath
+    description: Refiner authored class.
+    from_schema: https://example.org/schema-loop-graphrag/round0
+source_file: /Users/felice.faruolo/Personal/Thesis/schema_loop_graphrag/schema/schema_3.yaml

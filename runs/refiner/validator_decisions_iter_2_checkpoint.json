@@ -1,0 +1,16 @@
+{
+  "0": {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  "1": {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  }
+}

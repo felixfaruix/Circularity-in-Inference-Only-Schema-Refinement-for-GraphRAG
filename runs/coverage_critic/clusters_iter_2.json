@@ -1,0 +1,3685 @@
+[
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "country_or_nationality",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "director country",
+    "support": 4,
+    "question_ids": [
+      "0256a89c0bdd11eba7f7acde48001122",
+      "1d78b3de0bda11eba7f7acde48001122",
+      "51a54b280bd911eba7f7acde48001122",
+      "5397a6360bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director country",
+        "question_id": "0256a89c0bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director country",
+        "question_id": "1d78b3de0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director country",
+        "question_id": "51a54b280bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director country",
+        "question_id": "5397a6360bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "Person birth place",
+    "support": 19,
+    "question_ids": [
+      "040d84500bdb11eba7f7acde48001122",
+      "1cef1ab60bda11eba7f7acde48001122",
+      "227849560bdc11eba7f7acde48001122",
+      "253fc2c20bdc11eba7f7acde48001122",
+      "2c3dfcf20bdb11eba7f7acde48001122",
+      "2d63cca20bda11eba7f7acde48001122",
+      "52760eb60bd911eba7f7acde48001122",
+      "7cde72f60bd911eba7f7acde48001122",
+      "944dcf4a0bd911eba7f7acde48001122",
+      "950f22a20bda11eba7f7acde48001122",
+      "9c76e75e0bdb11eba7f7acde48001122",
+      "ab7f82dc0bdc11eba7f7acde48001122",
+      "ae9533fe0bdc11eba7f7acde48001122",
+      "b1e961260bda11eba7f7acde48001122",
+      "c8ca0a160bdb11eba7f7acde48001122",
+      "d346d3540bd911eba7f7acde48001122",
+      "d85a3b940bdc11eba7f7acde48001122",
+      "ee8661500bdb11eba7f7acde48001122",
+      "fc99e3d80bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person birth place",
+        "question_id": "040d84500bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "1cef1ab60bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person birth place",
+        "question_id": "227849560bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "253fc2c20bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "2c3dfcf20bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "2d63cca20bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "52760eb60bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "7cde72f60bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person birth place",
+        "question_id": "944dcf4a0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "950f22a20bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "9c76e75e0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "ab7f82dc0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person birth place",
+        "question_id": "ae9533fe0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "b1e961260bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person birth place",
+        "question_id": "c8ca0a160bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "d346d3540bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "d85a3b940bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "ee8661500bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place",
+        "question_id": "fc99e3d80bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "country_or_nationality",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "Person country",
+    "support": 4,
+    "question_ids": [
+      "04acfed60bdb11eba7f7acde48001122",
+      "16ec6d420bdc11eba7f7acde48001122",
+      "3c57ddd40bda11eba7f7acde48001122",
+      "8e8dcc1c0bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person country",
+        "question_id": "04acfed60bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person country",
+        "question_id": "16ec6d420bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person country",
+        "question_id": "3c57ddd40bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person country",
+        "question_id": "8e8dcc1c0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "mother death date",
+    "support": 2,
+    "question_ids": [
+      "05edd7960bdd11eba7f7acde48001122",
+      "821c5cb20bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "mother death date",
+        "question_id": "05edd7960bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "mother death date",
+        "question_id": "821c5cb20bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "director birth place",
+    "support": 3,
+    "question_ids": [
+      "0762d13e0bde11eba7f7acde48001122",
+      "9bc3e7280bd911eba7f7acde48001122",
+      "9ec5c44e0bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director birth place",
+        "question_id": "0762d13e0bde11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director birth place",
+        "question_id": "9bc3e7280bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director birth place",
+        "question_id": "9ec5c44e0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "director death date",
+    "support": 4,
+    "question_ids": [
+      "085d50380bdd11eba7f7acde48001122",
+      "2453d0ca0bdb11eba7f7acde48001122",
+      "88fcad980bdc11eba7f7acde48001122",
+      "9e82d1980bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director death date",
+        "question_id": "085d50380bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director death date",
+        "question_id": "2453d0ca0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director death date",
+        "question_id": "88fcad980bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director death date",
+        "question_id": "9e82d1980bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person death place via work",
+    "support": 5,
+    "question_ids": [
+      "08f32ae00bdd11eba7f7acde48001122",
+      "380711a40bdb11eba7f7acde48001122",
+      "411608da0bdc11eba7f7acde48001122",
+      "86255d040bdc11eba7f7acde48001122",
+      "b67801980bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place via work",
+        "question_id": "08f32ae00bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place via work",
+        "question_id": "380711a40bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place via work",
+        "question_id": "411608da0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place via work",
+        "question_id": "86255d040bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place via work",
+        "question_id": "b67801980bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person birth place via work",
+    "support": 3,
+    "question_ids": [
+      "099559ee0bda11eba7f7acde48001122",
+      "cef25a020bda11eba7f7acde48001122",
+      "fb9d85120bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place via work",
+        "question_id": "099559ee0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place via work",
+        "question_id": "cef25a020bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth place via work",
+        "question_id": "fb9d85120bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person death date",
+    "support": 25,
+    "question_ids": [
+      "0a037eee0bdd11eba7f7acde48001122",
+      "1458eb180bdd11eba7f7acde48001122",
+      "20a74cea0bdb11eba7f7acde48001122",
+      "26274f980bdc11eba7f7acde48001122",
+      "39aaf33a0bdc11eba7f7acde48001122",
+      "56da83100bd911eba7f7acde48001122",
+      "72fd6c080bdc11eba7f7acde48001122",
+      "779a31520bdb11eba7f7acde48001122",
+      "7aa713fa0bdc11eba7f7acde48001122",
+      "86ff5e2e0bdb11eba7f7acde48001122",
+      "89bd0a0c0bdc11eba7f7acde48001122",
+      "8d5b25ae0bdc11eba7f7acde48001122",
+      "9c94eb960bdb11eba7f7acde48001122",
+      "a42379120bdc11eba7f7acde48001122",
+      "a4ae4c980bd911eba7f7acde48001122",
+      "a4e12e5a0bda11eba7f7acde48001122",
+      "afd5796e0bdb11eba7f7acde48001122",
+      "c81df9aa0bdc11eba7f7acde48001122",
+      "cf9fbc3c0bdb11eba7f7acde48001122",
+      "d18bc4e40bdd11eba7f7acde48001122",
+      "dc9c32b60bdc11eba7f7acde48001122",
+      "e5a5e1360bdc11eba7f7acde48001122",
+      "ec913d940bda11eba7f7acde48001122",
+      "fa0966320bd911eba7f7acde48001122",
+      "fbd917620bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "0a037eee0bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "1458eb180bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "20a74cea0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "26274f980bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "39aaf33a0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "56da83100bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "72fd6c080bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "779a31520bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person death date",
+        "question_id": "7aa713fa0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person death date",
+        "question_id": "86ff5e2e0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "89bd0a0c0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "8d5b25ae0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "9c94eb960bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "a42379120bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "a4ae4c980bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person death date",
+        "question_id": "a4e12e5a0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "afd5796e0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "c81df9aa0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "cf9fbc3c0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "d18bc4e40bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person death date",
+        "question_id": "dc9c32b60bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "e5a5e1360bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "ec913d940bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "fa0966320bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date",
+        "question_id": "fbd917620bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person death location",
+    "support": 17,
+    "question_ids": [
+      "0a1035ee0bdd11eba7f7acde48001122",
+      "0b93b4d80bdb11eba7f7acde48001122",
+      "3b6e56ac0bdd11eba7f7acde48001122",
+      "52ed9dd20bd911eba7f7acde48001122",
+      "880354f20bda11eba7f7acde48001122",
+      "8f5047340bd911eba7f7acde48001122",
+      "9e55ce660bd911eba7f7acde48001122",
+      "a1fba84a0bdb11eba7f7acde48001122",
+      "b406d2e40bdb11eba7f7acde48001122",
+      "b6e95bbc0bdb11eba7f7acde48001122",
+      "c46090140bd911eba7f7acde48001122",
+      "c5d62f260bd911eba7f7acde48001122",
+      "c6c914300bdd11eba7f7acde48001122",
+      "d6ce85640bdc11eba7f7acde48001122",
+      "d9f66fec0bda11eba7f7acde48001122",
+      "df685ac20bd911eba7f7acde48001122",
+      "fe8f7f100bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "0a1035ee0bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "0b93b4d80bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "3b6e56ac0bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "52ed9dd20bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "880354f20bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "8f5047340bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "9e55ce660bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "a1fba84a0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "b406d2e40bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "b6e95bbc0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "c46090140bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "c5d62f260bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "c6c914300bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "d6ce85640bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "d9f66fec0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "df685ac20bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location",
+        "question_id": "fe8f7f100bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person attribute lookup",
+    "support": 2,
+    "question_ids": [
+      "0b5bf6dc0bdc11eba7f7acde48001122",
+      "a63975d00bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute lookup",
+        "question_id": "0b5bf6dc0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute lookup",
+        "question_id": "a63975d00bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person birthplace lookup",
+    "support": 3,
+    "question_ids": [
+      "0e9b6c700bdb11eba7f7acde48001122",
+      "50eb88860bda11eba7f7acde48001122",
+      "628170b00bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace lookup",
+        "question_id": "0e9b6c700bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace lookup",
+        "question_id": "50eb88860bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace lookup",
+        "question_id": "628170b00bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person death place",
+    "support": 12,
+    "question_ids": [
+      "1300f96a0bdb11eba7f7acde48001122",
+      "2f0f4c5c0bda11eba7f7acde48001122",
+      "52fcad540bd911eba7f7acde48001122",
+      "562666940bdb11eba7f7acde48001122",
+      "754d1a100bd911eba7f7acde48001122",
+      "7c6b36080bdc11eba7f7acde48001122",
+      "84b3ad440bdd11eba7f7acde48001122",
+      "aa2c2e300bdc11eba7f7acde48001122",
+      "ab46ccb80bdb11eba7f7acde48001122",
+      "bf3359a20bdc11eba7f7acde48001122",
+      "cd99d4720bdb11eba7f7acde48001122",
+      "cff842980bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place",
+        "question_id": "1300f96a0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place",
+        "question_id": "2f0f4c5c0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place",
+        "question_id": "52fcad540bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place",
+        "question_id": "562666940bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place",
+        "question_id": "754d1a100bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place",
+        "question_id": "7c6b36080bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place",
+        "question_id": "84b3ad440bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place",
+        "question_id": "aa2c2e300bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place",
+        "question_id": "ab46ccb80bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place",
+        "question_id": "bf3359a20bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place",
+        "question_id": "cd99d4720bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place",
+        "question_id": "cff842980bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person attribute missing",
+    "support": 4,
+    "question_ids": [
+      "14533d880bda11eba7f7acde48001122",
+      "d1b477c00bda11eba7f7acde48001122",
+      "e35c75dc0bd911eba7f7acde48001122",
+      "e911b8a60bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute missing",
+        "question_id": "14533d880bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute missing",
+        "question_id": "d1b477c00bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute missing",
+        "question_id": "e35c75dc0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person attribute missing",
+        "question_id": "e911b8a60bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "country_or_nationality",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person nationality via work",
+    "support": 4,
+    "question_ids": [
+      "1544ce0a0bda11eba7f7acde48001122",
+      "2da283600bdb11eba7f7acde48001122",
+      "a032fa500bda11eba7f7acde48001122",
+      "d22daa7a0bdd11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person nationality via work",
+        "question_id": "1544ce0a0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person nationality via work",
+        "question_id": "2da283600bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person nationality via work",
+        "question_id": "a032fa500bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person nationality via work",
+        "question_id": "d22daa7a0bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "creator_or_work_lookup",
+    "cluster_label": "person death date",
+    "support": 4,
+    "question_ids": [
+      "165a3b760bdb11eba7f7acde48001122",
+      "5a2128960bdc11eba7f7acde48001122",
+      "80c0e9d60bdd11eba7f7acde48001122",
+      "9c49b4680bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "creator_or_work_lookup",
+        "cluster_label": "person death date",
+        "question_id": "165a3b760bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "creator_or_work_lookup",
+        "cluster_label": "Person death date",
+        "question_id": "5a2128960bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "creator_or_work_lookup",
+        "cluster_label": "person death date",
+        "question_id": "80c0e9d60bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "creator_or_work_lookup",
+        "cluster_label": "person death date",
+        "question_id": "9c49b4680bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person attribute via work",
+    "support": 5,
+    "question_ids": [
+      "195f34ee0bda11eba7f7acde48001122",
+      "3b9d628c0bdb11eba7f7acde48001122",
+      "3bbb79fc0bdb11eba7f7acde48001122",
+      "64dc4a800bdd11eba7f7acde48001122",
+      "c40a18a60bd911eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute via work",
+        "question_id": "195f34ee0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute via work",
+        "question_id": "3b9d628c0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute via work",
+        "question_id": "3bbb79fc0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute via work",
+        "question_id": "64dc4a800bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person attribute via work",
+        "question_id": "c40a18a60bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person burial place",
+    "support": 3,
+    "question_ids": [
+      "1b7fd7b80bdc11eba7f7acde48001122",
+      "330651d00bde11eba7f7acde48001122",
+      "bb5075520bd911eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person burial place",
+        "question_id": "1b7fd7b80bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person burial place",
+        "question_id": "330651d00bde11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person burial place",
+        "question_id": "bb5075520bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person birthplace",
+    "support": 10,
+    "question_ids": [
+      "1b90f9aa0bda11eba7f7acde48001122",
+      "2ce5a2380bde11eba7f7acde48001122",
+      "7e36d59e0bd911eba7f7acde48001122",
+      "8dbe10c40bdc11eba7f7acde48001122",
+      "8e910bf80bd911eba7f7acde48001122",
+      "93ef8ba40bdb11eba7f7acde48001122",
+      "b70549540bda11eba7f7acde48001122",
+      "dcb65bfa0bdc11eba7f7acde48001122",
+      "f27bde480bdb11eba7f7acde48001122",
+      "f960de220bd911eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace",
+        "question_id": "1b90f9aa0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace",
+        "question_id": "2ce5a2380bde11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace",
+        "question_id": "7e36d59e0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace",
+        "question_id": "8dbe10c40bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace",
+        "question_id": "8e910bf80bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace",
+        "question_id": "93ef8ba40bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace",
+        "question_id": "b70549540bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace",
+        "question_id": "dcb65bfa0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace",
+        "question_id": "f27bde480bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace",
+        "question_id": "f960de220bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "award_or_event",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person award",
+    "support": 3,
+    "question_ids": [
+      "1c59cbee0bdc11eba7f7acde48001122",
+      "5b18e28c0bd911eba7f7acde48001122",
+      "88841e520bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "award_or_event",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person award",
+        "question_id": "1c59cbee0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "award_or_event",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person award",
+        "question_id": "5b18e28c0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "award_or_event",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person award",
+        "question_id": "88841e520bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "attribute of related person",
+    "support": 4,
+    "question_ids": [
+      "1da241360bda11eba7f7acde48001122",
+      "6fab00300bda11eba7f7acde48001122",
+      "a21a30c00bdc11eba7f7acde48001122",
+      "c3f822b20bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "attribute of related person",
+        "question_id": "1da241360bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "attribute of related person",
+        "question_id": "6fab00300bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "attribute of related person",
+        "question_id": "a21a30c00bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "attribute of related person",
+        "question_id": "c3f822b20bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person birth date via work",
+    "support": 11,
+    "question_ids": [
+      "218bbb9a0bdc11eba7f7acde48001122",
+      "2b335d820bdd11eba7f7acde48001122",
+      "3c3907680bdc11eba7f7acde48001122",
+      "44fbf6540bdb11eba7f7acde48001122",
+      "62c4a50e0bdc11eba7f7acde48001122",
+      "7555fb020bda11eba7f7acde48001122",
+      "913259e60bdb11eba7f7acde48001122",
+      "ba9b7cea0bdb11eba7f7acde48001122",
+      "cc878a560bdc11eba7f7acde48001122",
+      "dc82f1f40bda11eba7f7acde48001122",
+      "f1121a2c0bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date via work",
+        "question_id": "218bbb9a0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person birth date via work",
+        "question_id": "2b335d820bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date via work",
+        "question_id": "3c3907680bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date via work",
+        "question_id": "44fbf6540bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date via work",
+        "question_id": "62c4a50e0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date via work",
+        "question_id": "7555fb020bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date via work",
+        "question_id": "913259e60bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date via work",
+        "question_id": "ba9b7cea0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date via work",
+        "question_id": "cc878a560bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date via work",
+        "question_id": "dc82f1f40bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date via work",
+        "question_id": "f1121a2c0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person birth date",
+    "support": 26,
+    "question_ids": [
+      "224dfb360bde11eba7f7acde48001122",
+      "300f7ed60bdc11eba7f7acde48001122",
+      "304a47d80bdb11eba7f7acde48001122",
+      "3c3be05e0bdd11eba7f7acde48001122",
+      "470e64ee0bdc11eba7f7acde48001122",
+      "51d3864c0bdd11eba7f7acde48001122",
+      "553b29340bdd11eba7f7acde48001122",
+      "55fd04980bdb11eba7f7acde48001122",
+      "5aff5e0e0bdc11eba7f7acde48001122",
+      "5bd699f40bdd11eba7f7acde48001122",
+      "652cafba0bd911eba7f7acde48001122",
+      "6da95a480bda11eba7f7acde48001122",
+      "780624d00bda11eba7f7acde48001122",
+      "7d2b0f4e0bd911eba7f7acde48001122",
+      "86a2fa520bdc11eba7f7acde48001122",
+      "b6faa5ca0bdb11eba7f7acde48001122",
+      "d0190c400bdb11eba7f7acde48001122",
+      "d4c7241c0bda11eba7f7acde48001122",
+      "da75cf440bda11eba7f7acde48001122",
+      "e33d23a20bda11eba7f7acde48001122",
+      "ea4d0c0a0bdc11eba7f7acde48001122",
+      "ee2b1c2e0bda11eba7f7acde48001122",
+      "ee74d1660bda11eba7f7acde48001122",
+      "f9e4444e0bdc11eba7f7acde48001122",
+      "fa9654640bdb11eba7f7acde48001122",
+      "fb12fbee0bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "224dfb360bde11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "300f7ed60bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "304a47d80bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "3c3be05e0bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "470e64ee0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "51d3864c0bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "553b29340bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "55fd04980bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "5aff5e0e0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person birth date",
+        "question_id": "5bd699f40bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "652cafba0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "6da95a480bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "780624d00bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "7d2b0f4e0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "86a2fa520bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person birth date",
+        "question_id": "b6faa5ca0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "d0190c400bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "d4c7241c0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "da75cf440bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "e33d23a20bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "ea4d0c0a0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "ee2b1c2e0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "ee74d1660bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "f9e4444e0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "fa9654640bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date",
+        "question_id": "fb12fbee0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person birthday",
+    "support": 6,
+    "question_ids": [
+      "230f342a0bdb11eba7f7acde48001122",
+      "3c78f69a0bda11eba7f7acde48001122",
+      "8668d10c0bdb11eba7f7acde48001122",
+      "9502358c0bdb11eba7f7acde48001122",
+      "b888525e0bd911eba7f7acde48001122",
+      "ca956aa80bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthday",
+        "question_id": "230f342a0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthday",
+        "question_id": "3c78f69a0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthday",
+        "question_id": "8668d10c0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthday",
+        "question_id": "9502358c0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthday",
+        "question_id": "b888525e0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthday",
+        "question_id": "ca956aa80bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "parent birth date",
+    "support": 4,
+    "question_ids": [
+      "253161f20bda11eba7f7acde48001122",
+      "78514e840bd911eba7f7acde48001122",
+      "d427596a0bd911eba7f7acde48001122",
+      "fcf388fc0bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "parent birth date",
+        "question_id": "253161f20bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Parent birth date",
+        "question_id": "78514e840bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "parent birth date",
+        "question_id": "d427596a0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "parent birth date",
+        "question_id": "fcf388fc0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person death date missing",
+    "support": 3,
+    "question_ids": [
+      "26c8c3740bdb11eba7f7acde48001122",
+      "674329600bdd11eba7f7acde48001122",
+      "77ce34d40bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date missing",
+        "question_id": "26c8c3740bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date missing",
+        "question_id": "674329600bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date missing",
+        "question_id": "77ce34d40bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "person",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person spouse",
+    "support": 2,
+    "question_ids": [
+      "28b874340bdd11eba7f7acde48001122",
+      "e436d0220bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "person",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person spouse",
+        "question_id": "28b874340bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "person",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person spouse",
+        "question_id": "e436d0220bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "parent death date",
+    "support": 8,
+    "question_ids": [
+      "290085360bdc11eba7f7acde48001122",
+      "89ae1ae80bdb11eba7f7acde48001122",
+      "9417f2980bda11eba7f7acde48001122",
+      "b01a3b5a0bd911eba7f7acde48001122",
+      "b124784e0bd911eba7f7acde48001122",
+      "b3eab2d40bdc11eba7f7acde48001122",
+      "bdab0d040bdd11eba7f7acde48001122",
+      "f2391a480bdd11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "parent death date",
+        "question_id": "290085360bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "parent death date",
+        "question_id": "89ae1ae80bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "parent death date",
+        "question_id": "9417f2980bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "parent death date",
+        "question_id": "b01a3b5a0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "parent death date",
+        "question_id": "b124784e0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "parent death date",
+        "question_id": "b3eab2d40bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "parent death date",
+        "question_id": "bdab0d040bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "parent death date",
+        "question_id": "f2391a480bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person date from work",
+    "support": 2,
+    "question_ids": [
+      "2941ca5a0bdc11eba7f7acde48001122",
+      "8a2339b00bd911eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person date from work",
+        "question_id": "2941ca5a0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person date from work",
+        "question_id": "8a2339b00bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "Composer birth date",
+    "support": 3,
+    "question_ids": [
+      "2a2f22180bdd11eba7f7acde48001122",
+      "61df8a820bdc11eba7f7acde48001122",
+      "7bd782400bdd11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Composer birth date",
+        "question_id": "2a2f22180bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "composer birth date",
+        "question_id": "61df8a820bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "composer birth date",
+        "question_id": "7bd782400bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person death date via work",
+    "support": 10,
+    "question_ids": [
+      "2cc2b29c0bdd11eba7f7acde48001122",
+      "46c2fbf40bdb11eba7f7acde48001122",
+      "7bcc2b9a0bdb11eba7f7acde48001122",
+      "86c87a940bdb11eba7f7acde48001122",
+      "8d5aacce0bdb11eba7f7acde48001122",
+      "90d0fdce0bd911eba7f7acde48001122",
+      "99c0c7520bd911eba7f7acde48001122",
+      "f88e6c2a0bda11eba7f7acde48001122",
+      "f9d662a00bd911eba7f7acde48001122",
+      "fb428d740bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date via work",
+        "question_id": "2cc2b29c0bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date via work",
+        "question_id": "46c2fbf40bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date via work",
+        "question_id": "7bcc2b9a0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date via work",
+        "question_id": "86c87a940bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date via work",
+        "question_id": "8d5aacce0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date via work",
+        "question_id": "90d0fdce0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date via work",
+        "question_id": "99c0c7520bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date via work",
+        "question_id": "f88e6c2a0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date via work",
+        "question_id": "f9d662a00bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death date via work",
+        "question_id": "fb428d740bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "country_or_nationality",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person nationality",
+    "support": 7,
+    "question_ids": [
+      "2dc3f9740bda11eba7f7acde48001122",
+      "61085f120bdc11eba7f7acde48001122",
+      "6df34f200bdc11eba7f7acde48001122",
+      "a36d77140bd911eba7f7acde48001122",
+      "cb8c10700bd911eba7f7acde48001122",
+      "cdef3e1c0bdb11eba7f7acde48001122",
+      "f2ae4b0e0bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person nationality",
+        "question_id": "2dc3f9740bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person nationality",
+        "question_id": "61085f120bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person nationality",
+        "question_id": "6df34f200bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person nationality",
+        "question_id": "a36d77140bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person nationality",
+        "question_id": "cb8c10700bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person nationality",
+        "question_id": "cdef3e1c0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person nationality",
+        "question_id": "f2ae4b0e0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "creator birthplace",
+    "support": 2,
+    "question_ids": [
+      "31a48d2e0bda11eba7f7acde48001122",
+      "b73e938e0bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "creator birthplace",
+        "question_id": "31a48d2e0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Creator birthplace",
+        "question_id": "b73e938e0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person attribute lookup",
+    "support": 3,
+    "question_ids": [
+      "34e7ea9e0bda11eba7f7acde48001122",
+      "8ce1ee4e0bd911eba7f7acde48001122",
+      "af82b0c80bd911eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute lookup",
+        "question_id": "34e7ea9e0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute lookup",
+        "question_id": "8ce1ee4e0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute lookup",
+        "question_id": "af82b0c80bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person study location",
+    "support": 2,
+    "question_ids": [
+      "35feba140bdc11eba7f7acde48001122",
+      "4b70a76c0bdd11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person study location",
+        "question_id": "35feba140bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person study location",
+        "question_id": "4b70a76c0bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "creator_or_work_lookup",
+    "cluster_label": "person death date missing",
+    "support": 2,
+    "question_ids": [
+      "39082a940bda11eba7f7acde48001122",
+      "f67653740bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "creator_or_work_lookup",
+        "cluster_label": "person death date missing",
+        "question_id": "39082a940bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "creator_or_work_lookup",
+        "cluster_label": "person death date missing",
+        "question_id": "f67653740bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "country_or_nationality",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "Person country via work",
+    "support": 2,
+    "question_ids": [
+      "3bcb50460bdd11eba7f7acde48001122",
+      "68ad5c220bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person country via work",
+        "question_id": "3bcb50460bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person country via work",
+        "question_id": "68ad5c220bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "spouse death date",
+    "support": 2,
+    "question_ids": [
+      "3da4a46c0bdd11eba7f7acde48001122",
+      "584521940bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "spouse death date",
+        "question_id": "3da4a46c0bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "spouse death date",
+        "question_id": "584521940bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "person",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person parent",
+    "support": 3,
+    "question_ids": [
+      "42e917c60bda11eba7f7acde48001122",
+      "b16e9ebe0bda11eba7f7acde48001122",
+      "d17d68d00bd911eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "person",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person parent",
+        "question_id": "42e917c60bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "person",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person parent",
+        "question_id": "b16e9ebe0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "person",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person parent",
+        "question_id": "d17d68d00bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person birth location",
+    "support": 4,
+    "question_ids": [
+      "45309bea0bd911eba7f7acde48001122",
+      "63db0fd60bdd11eba7f7acde48001122",
+      "656597600bdb11eba7f7acde48001122",
+      "7ec1adb40bdd11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth location",
+        "question_id": "45309bea0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth location",
+        "question_id": "63db0fd60bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth location",
+        "question_id": "656597600bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth location",
+        "question_id": "7ec1adb40bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person birthplace via work",
+    "support": 5,
+    "question_ids": [
+      "4960c3a40bdc11eba7f7acde48001122",
+      "4a9053e40bdb11eba7f7acde48001122",
+      "74ae546e0bdb11eba7f7acde48001122",
+      "a92d02220bda11eba7f7acde48001122",
+      "b6770c2e0bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace via work",
+        "question_id": "4960c3a40bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace via work",
+        "question_id": "4a9053e40bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace via work",
+        "question_id": "74ae546e0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace via work",
+        "question_id": "a92d02220bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace via work",
+        "question_id": "b6770c2e0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person birthday missing",
+    "support": 2,
+    "question_ids": [
+      "49a6f3740bdc11eba7f7acde48001122",
+      "9e99a0480bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthday missing",
+        "question_id": "49a6f3740bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthday missing",
+        "question_id": "9e99a0480bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "performer birthplace",
+    "support": 2,
+    "question_ids": [
+      "4d373d000bdc11eba7f7acde48001122",
+      "b67599380bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "performer birthplace",
+        "question_id": "4d373d000bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "performer birthplace",
+        "question_id": "b67599380bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "performer birth place",
+    "support": 2,
+    "question_ids": [
+      "4e9c29140bda11eba7f7acde48001122",
+      "867f383e0bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "performer birth place",
+        "question_id": "4e9c29140bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "performer birth place",
+        "question_id": "867f383e0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person date attribute",
+    "support": 6,
+    "question_ids": [
+      "55d22fb80bd911eba7f7acde48001122",
+      "8ad7c88c0bdc11eba7f7acde48001122",
+      "93e04e0a0bdb11eba7f7acde48001122",
+      "e168a0860bdc11eba7f7acde48001122",
+      "e9ecbc9a0bd911eba7f7acde48001122",
+      "fe09bc3a0bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person date attribute",
+        "question_id": "55d22fb80bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person date attribute",
+        "question_id": "8ad7c88c0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person date attribute",
+        "question_id": "93e04e0a0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person date attribute",
+        "question_id": "e168a0860bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person date attribute",
+        "question_id": "e9ecbc9a0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person date attribute",
+        "question_id": "fe09bc3a0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "intermediate person birthplace",
+    "support": 2,
+    "question_ids": [
+      "5a0fc2740bda11eba7f7acde48001122",
+      "f4e0f7840bdd11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "intermediate person birthplace",
+        "question_id": "5a0fc2740bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Intermediate person birthplace",
+        "question_id": "f4e0f7840bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "country_or_nationality",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "creator nationality",
+    "support": 2,
+    "question_ids": [
+      "5b841e9e0bde11eba7f7acde48001122",
+      "6a7dbf7e0bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "creator nationality",
+        "question_id": "5b841e9e0bde11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "creator nationality",
+        "question_id": "6a7dbf7e0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "Person attribute via work",
+    "support": 5,
+    "question_ids": [
+      "5e9458800bdc11eba7f7acde48001122",
+      "b735ec300bda11eba7f7acde48001122",
+      "e51b64580bdb11eba7f7acde48001122",
+      "fbaf76600bda11eba7f7acde48001122",
+      "fd5e556a0bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person attribute via work",
+        "question_id": "5e9458800bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute via work",
+        "question_id": "b735ec300bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person attribute via work",
+        "question_id": "e51b64580bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person attribute via work",
+        "question_id": "fbaf76600bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Person attribute via work",
+        "question_id": "fd5e556a0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "creator death date",
+    "support": 2,
+    "question_ids": [
+      "61ebe0700bdc11eba7f7acde48001122",
+      "ac71a5c40bd911eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "creator death date",
+        "question_id": "61ebe0700bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "creator death date",
+        "question_id": "ac71a5c40bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "country_or_nationality",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "director nationality",
+    "support": 2,
+    "question_ids": [
+      "6894adfe0bdb11eba7f7acde48001122",
+      "c0458e2c0bdd11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director nationality",
+        "question_id": "6894adfe0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director nationality",
+        "question_id": "c0458e2c0bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person birth date from work",
+    "support": 2,
+    "question_ids": [
+      "6d9f97900bdc11eba7f7acde48001122",
+      "d32f0ef80bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date from work",
+        "question_id": "6d9f97900bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birth date from work",
+        "question_id": "d32f0ef80bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "country_or_nationality",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "Nationality of director",
+    "support": 2,
+    "question_ids": [
+      "70a18d620bdd11eba7f7acde48001122",
+      "754cd2020bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Nationality of director",
+        "question_id": "70a18d620bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "country_or_nationality",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Nationality of director",
+        "question_id": "754cd2020bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person birthday via work",
+    "support": 2,
+    "question_ids": [
+      "736d171c0bda11eba7f7acde48001122",
+      "f4880db60bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthday via work",
+        "question_id": "736d171c0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthday via work",
+        "question_id": "f4880db60bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person death place missing",
+    "support": 2,
+    "question_ids": [
+      "738e379e0bda11eba7f7acde48001122",
+      "775ef03e0bda11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place missing",
+        "question_id": "738e379e0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death place missing",
+        "question_id": "775ef03e0bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "Creator birth date",
+    "support": 2,
+    "question_ids": [
+      "7457e6300bd911eba7f7acde48001122",
+      "a8ce8aba0bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Creator birth date",
+        "question_id": "7457e6300bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Creator birth date",
+        "question_id": "a8ce8aba0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "director birthplace",
+    "support": 2,
+    "question_ids": [
+      "86c971140bdc11eba7f7acde48001122",
+      "e69254b80bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director birthplace",
+        "question_id": "86c971140bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director birthplace",
+        "question_id": "e69254b80bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person date of birth",
+    "support": 3,
+    "question_ids": [
+      "930389680bd911eba7f7acde48001122",
+      "abf1db200bdc11eba7f7acde48001122",
+      "d62523940bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person date of birth",
+        "question_id": "930389680bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person date of birth",
+        "question_id": "abf1db200bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person date of birth",
+        "question_id": "d62523940bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "Director death place",
+    "support": 2,
+    "question_ids": [
+      "966742380bda11eba7f7acde48001122",
+      "a275163a0bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "Director death place",
+        "question_id": "966742380bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director death place",
+        "question_id": "a275163a0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person birthplace via work director",
+    "support": 2,
+    "question_ids": [
+      "9dc8b8e80bdc11eba7f7acde48001122",
+      "c484beb80bdd11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace via work director",
+        "question_id": "9dc8b8e80bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person birthplace via work director",
+        "question_id": "c484beb80bdd11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "person",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "child of person",
+    "support": 2,
+    "question_ids": [
+      "a1b9e5ce0bd911eba7f7acde48001122",
+      "f8eac06e0bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "person",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "child of person",
+        "question_id": "a1b9e5ce0bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "person",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "child of person",
+        "question_id": "f8eac06e0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "other",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person death reason",
+    "support": 2,
+    "question_ids": [
+      "b68058d00bd911eba7f7acde48001122",
+      "ed5338080bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "other",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death reason",
+        "question_id": "b68058d00bd911eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "other",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death reason",
+        "question_id": "ed5338080bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "date",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "director birth date",
+    "support": 2,
+    "question_ids": [
+      "cdf5aa640bda11eba7f7acde48001122",
+      "e3e76dec0bdc11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director birth date",
+        "question_id": "cdf5aa640bda11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "date",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "director birth date",
+        "question_id": "e3e76dec0bdc11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  },
+  {
+    "failure_shape": "person_attribute",
+    "answer_focus": "place",
+    "hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person death location via work",
+    "support": 2,
+    "question_ids": [
+      "d6d9ec2a0bdb11eba7f7acde48001122",
+      "f688c5e60bdb11eba7f7acde48001122"
+    ],
+    "signals": [
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location via work",
+        "question_id": "d6d9ec2a0bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      },
+      {
+        "failure_shape": "person_attribute",
+        "answer_focus": "place",
+        "hop_pattern": "attribute_of_intermediate",
+        "cluster_label": "person death location via work",
+        "question_id": "f688c5e60bdb11eba7f7acde48001122",
+        "model_id": "gemini-2.5-flash",
+        "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+      }
+    ]
+  }
+]

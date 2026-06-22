@@ -1,0 +1,8 @@
+{
+  "schema_sha256": "8a926e86701a22d78dd517aa2638759dab55c263c7fcdf73217f77e2a4b257f5",
+  "cluster_fingerprint": "73ae861afaaca9abd6f9b7b085af61be10a833b7e8eea6f98b78afdacd3e433e",
+  "representative_bundle_fingerprint": "db9c1a193a428ee2880a78813b52dd70a169bfac306460e8aeb840232d59ae17",
+  "refiner_model_id": "gemini-3.1-pro-preview",
+  "refiner_prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290",
+  "refiner_max_cluster_examples": 8
+}

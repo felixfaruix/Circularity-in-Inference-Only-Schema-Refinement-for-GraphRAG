@@ -1,0 +1,36 @@
+[
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "Film",
+    "relation": "country_of_origin",
+    "object_type": "Country",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "country_or_nationality",
+    "cluster_hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person nationality via work",
+    "question_ids": [
+      "1544ce0a0bda11eba7f7acde48001122",
+      "2da283600bdb11eba7f7acde48001122",
+      "a032fa500bda11eba7f7acde48001122",
+      "d22daa7a0bdd11eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "Person",
+    "relation": "died_from",
+    "object_type": "CauseOfDeath",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "other",
+    "cluster_hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person death reason",
+    "question_ids": [
+      "b68058d00bd911eba7f7acde48001122",
+      "ed5338080bdb11eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  }
+]

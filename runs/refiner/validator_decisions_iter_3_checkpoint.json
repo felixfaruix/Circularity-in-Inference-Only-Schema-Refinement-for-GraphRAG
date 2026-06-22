@@ -1,0 +1,16 @@
+{
+  "0": {
+    "edit_kind": "add_relation_type",
+    "accepted": false,
+    "reason": "near_duplicate",
+    "detail": "relation child_of already exists",
+    "prompt_sha256": null
+  },
+  "1": {
+    "edit_kind": "add_relation_type",
+    "accepted": false,
+    "reason": "near_duplicate",
+    "detail": "relation located_in already exists",
+    "prompt_sha256": null
+  }
+}

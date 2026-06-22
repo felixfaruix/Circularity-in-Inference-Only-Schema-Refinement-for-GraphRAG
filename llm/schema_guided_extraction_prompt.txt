@@ -1,0 +1,27 @@
+You read one corpus passage and extract only the facts the schema below can express.
+
+Rules:
+1. Use only the passage text. Do not use outside knowledge.
+2. Extract subject relation object triples grounded in the passage.
+3. Use only the listed relation names as relation tokens. Do not invent relations or classes.
+4. Write a triple only when its relation is listed and its subject and object fit that relation's allowed classes.
+5. Keep the subject and object as short surface phrases from the passage, not class names.
+6. Drop facts the schema cannot express.
+7. Return only JSON matching the configured response schema. Return an empty list when no allowed triple fits.
+
+Entity classes:
+{entity_classes}
+
+Allowed relations (subject class, relation, object class):
+{relation_signatures}
+
+Example:
+Passage:
+Example Film was directed by Jane Doe and released by Example Studio.
+
+Allowed relations:
+- (Film, directed_by, Person)
+- (Film, released_by, Organization)
+
+Output JSON:
+[{"subject": "Example Film", "relation": "directed_by", "object": "Jane Doe"}, {"subject": "Example Film", "relation": "released_by", "object": "Example Studio"}]

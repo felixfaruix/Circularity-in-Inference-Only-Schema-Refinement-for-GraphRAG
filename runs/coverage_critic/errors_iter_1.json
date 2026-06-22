@@ -1,0 +1,82 @@
+{
+  "0f6f7dda0bdb11eba7f7acde48001122": {
+    "question_id": "0f6f7dda0bdb11eba7f7acde48001122",
+    "question": "Why did the director of film Under The Cherry Moon die?",
+    "error_type": "ValidationError",
+    "error": "1 validation error for list[CoverageSignalModel] 0.cluster_label Value error, cluster_label must not contain schema-edit language [type=value_error, input_value='person death cause', input_type=str] For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+    "model_id": "gemini-2.5-flash",
+    "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+  },
+  "3ce9ead20bdd11eba7f7acde48001122": {
+    "question_id": "3ce9ead20bdd11eba7f7acde48001122",
+    "question": "When is Keaton Simons's father's birthday?",
+    "error_type": "ValidationError",
+    "error": "1 validation error for list[CoverageSignalModel] 0.cluster_label Value error, cluster_label must not contain schema-edit language [type=value_error, input_value='parent entity not found', input_type=str] For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+    "model_id": "gemini-2.5-flash",
+    "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+  },
+  "792cd4d60bd911eba7f7acde48001122": {
+    "question_id": "792cd4d60bd911eba7f7acde48001122",
+    "question": "What is the cause of death of director of film Road Kill (2010 Film)?",
+    "error_type": "ValidationError",
+    "error": "1 validation error for list[CoverageSignalModel] 0.cluster_label Value error, cluster_label must not contain schema-edit language [type=value_error, input_value='cause of death of director', input_type=str] For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+    "model_id": "gemini-2.5-flash",
+    "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+  },
+  "7fd2c60c0bdd11eba7f7acde48001122": {
+    "question_id": "7fd2c60c0bdd11eba7f7acde48001122",
+    "question": "Why did the founder of university University Of Birmingham die?",
+    "error_type": "ValidationError",
+    "error": "1 validation error for list[CoverageSignalModel] 0.cluster_label Value error, cluster_label must not contain schema-edit language [type=value_error, input_value='person cause of death', input_type=str] For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+    "model_id": "gemini-2.5-flash",
+    "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+  },
+  "9a2ed65a0bdb11eba7f7acde48001122": {
+    "question_id": "9a2ed65a0bdb11eba7f7acde48001122",
+    "question": "Why did the performer of song Treasure Of Love die?",
+    "error_type": "ValidationError",
+    "error": "1 validation error for list[CoverageSignalModel] 0.cluster_label Value error, cluster_label must not contain schema-edit language [type=value_error, input_value='person death cause', input_type=str] For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+    "model_id": "gemini-2.5-flash",
+    "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+  },
+  "a4c594fa0bdb11eba7f7acde48001122": {
+    "question_id": "a4c594fa0bdb11eba7f7acde48001122",
+    "question": "Why did the director of film An Angel From Texas die?",
+    "error_type": "ValidationError",
+    "error": "1 validation error for list[CoverageSignalModel] 0.cluster_label Value error, cluster_label must not contain schema-edit language [type=value_error, input_value='person death cause', input_type=str] For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+    "model_id": "gemini-2.5-flash",
+    "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+  },
+  "d17d68d00bd911eba7f7acde48001122": {
+    "question_id": "d17d68d00bd911eba7f7acde48001122",
+    "question": "Who is the father of the director of film 3 Chains O' Gold?",
+    "error_type": "ValidationError",
+    "error": "1 validation error for list[CoverageSignalModel] 0.cluster_label Value error, cluster_label must not contain schema-edit language [type=value_error, input_value='person family relation', input_type=str] For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+    "model_id": "gemini-2.5-flash",
+    "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+  },
+  "e8578eac0bdc11eba7f7acde48001122": {
+    "question_id": "e8578eac0bdc11eba7f7acde48001122",
+    "question": "Why did the director of film Doc (Film) die?",
+    "error_type": "ValidationError",
+    "error": "1 validation error for list[CoverageSignalModel] 0.cluster_label Value error, cluster_label must not contain schema-edit language [type=value_error, input_value='person death cause', input_type=str] For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+    "model_id": "gemini-2.5-flash",
+    "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+  },
+  "f0518f640bdb11eba7f7acde48001122": {
+    "question_id": "f0518f640bdb11eba7f7acde48001122",
+    "question": "What is the cause of death of director of film Call Her Savage?",
+    "error_type": "ValidationError",
+    "error": "1 validation error for list[CoverageSignalModel] 0.cluster_label Value error, cluster_label must not contain schema-edit language [type=value_error, input_value='person cause of death', input_type=str] For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+    "model_id": "gemini-2.5-flash",
+    "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+  },
+  "fb28cb920bda11eba7f7acde48001122": {
+    "question_id": "fb28cb920bda11eba7f7acde48001122",
+    "question": "Who is the father of the performer of song Blue Gangsta?",
+    "error_type": "ValidationError",
+    "error": "1 validation error for list[CoverageSignalModel] 0.cluster_label Value error, cluster_label must not contain schema-edit language [type=value_error, input_value='person family relation', input_type=str] For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+    "model_id": "gemini-2.5-flash",
+    "prompt_sha256": "6f7fe714e2f5666ea102758a579655decfada3e9b073d1bad94b50f8a30f87ad"
+  }
+}

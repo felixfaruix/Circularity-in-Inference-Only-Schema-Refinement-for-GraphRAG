@@ -1,0 +1,9 @@
+{
+  "passage_unit": "one 2wiki context paragraph",
+  "render_format": "title newline sentences joined by space",
+  "dedup_key": "md5 of rendered passage text",
+  "pool_scope": "one global pool over judged population gold and distractor passages",
+  "role_scope": "gold and distractor are stored on question passage links",
+  "supporting_fact_scope": "gold links store exact 2wiki supporting fact indices and sentence texts for later reasoning path severity",
+  "docs_order": "sort passage ids before returning retriever docs"
+}

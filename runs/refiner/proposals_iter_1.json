@@ -1,0 +1,156 @@
+[
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "Publication",
+    "relation": "edited_by",
+    "object_type": "Person",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "date",
+    "cluster_hop_pattern": "creator_or_work_lookup",
+    "cluster_label": "person attribute via work",
+    "question_ids": [
+      "165a3b760bdb11eba7f7acde48001122",
+      "1f7488500bdc11eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "Person",
+    "relation": "has_nationality",
+    "object_type": "Country",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "country_or_nationality",
+    "cluster_hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "Director country",
+    "question_ids": [
+      "1d78b3de0bda11eba7f7acde48001122",
+      "296ae5860bda11eba7f7acde48001122",
+      "3a997ac40bdb11eba7f7acde48001122",
+      "51a54b280bd911eba7f7acde48001122",
+      "5397a6360bdb11eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "Person",
+    "relation": "has_nationality",
+    "object_type": "Country",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "country_or_nationality",
+    "cluster_hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person nationality",
+    "question_ids": [
+      "2da283600bdb11eba7f7acde48001122",
+      "4414c4c80bdb11eba7f7acde48001122",
+      "754cd2020bda11eba7f7acde48001122",
+      "cb8c10700bd911eba7f7acde48001122",
+      "d22daa7a0bdd11eba7f7acde48001122",
+      "d871ac900bda11eba7f7acde48001122",
+      "f2ae4b0e0bda11eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "Person",
+    "relation": "nationality",
+    "object_type": "Country",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "country_or_nationality",
+    "cluster_hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "creator nationality",
+    "question_ids": [
+      "2dc3f9740bda11eba7f7acde48001122",
+      "5b841e9e0bde11eba7f7acde48001122",
+      "6a7dbf7e0bdc11eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "Person",
+    "relation": "citizen_of",
+    "object_type": "Country",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "country_or_nationality",
+    "cluster_hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person country",
+    "question_ids": [
+      "3c57ddd40bda11eba7f7acde48001122",
+      "68ad5c220bdc11eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "Person",
+    "relation": "has_nationality",
+    "object_type": "Country",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "country_or_nationality",
+    "cluster_hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person nationality lookup",
+    "question_ids": [
+      "4e08a48e0bdd11eba7f7acde48001122",
+      "acfca7aa0bd911eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "Person",
+    "relation": "has_nationality",
+    "object_type": "Country",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "country_or_nationality",
+    "cluster_hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "director nationality",
+    "question_ids": [
+      "6894adfe0bdb11eba7f7acde48001122",
+      "c0458e2c0bdd11eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "Person",
+    "relation": "has_nationality",
+    "object_type": "Country",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "country_or_nationality",
+    "cluster_hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person nationality via work",
+    "question_ids": [
+      "70a18d620bdd11eba7f7acde48001122",
+      "bb41bf080bd911eba7f7acde48001122",
+      "e2324b6e0bd911eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "Person",
+    "relation": "nationality",
+    "object_type": "Country",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "country_or_nationality",
+    "cluster_hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person's country of origin",
+    "question_ids": [
+      "a85f76de0bdc11eba7f7acde48001122",
+      "f80c29d00bdb11eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  }
+]

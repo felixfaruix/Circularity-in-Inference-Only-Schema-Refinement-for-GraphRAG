@@ -1,0 +1,7 @@
+{
+  "schema_sha256": "36f817d7538956c2abab5b6fc8167ba756a5416bb17eebe867400c98715d61d4",
+  "proposal_fingerprint": "30e6d37f658a9f93fb4a5bfee2068ed63df122cf80b87f4cce119812e8f787a1",
+  "validator_model_id": "gemini-3.5-flash",
+  "validator_prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed",
+  "validator_contract_version": "batch_dedup_v1"
+}

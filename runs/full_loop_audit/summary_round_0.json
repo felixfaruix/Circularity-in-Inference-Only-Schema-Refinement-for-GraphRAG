@@ -1,0 +1,114 @@
+{
+  "iteration_label": "round_0",
+  "iteration_index": 0,
+  "start_schema_path": "/Users/felice.faruolo/Personal/Thesis/schema_loop_graphrag/schema/round0_schema.yaml",
+  "next_schema_path": "/Users/felice.faruolo/Personal/Thesis/schema_loop_graphrag/schema/schema_1.yaml",
+  "elapsed_seconds": 38.47,
+  "question_count": 1467,
+  "retrieval_records": 1467,
+  "reader_verdicts": 1467,
+  "failed_questions": 894,
+  "eligible_for_refinement": 527,
+  "forwarded_clusters": 74,
+  "proposals": 62,
+  "accepted_edits": 6,
+  "rejected_edits": 56,
+  "artifact_status": {
+    "schema": {
+      "path": "schema/round0_schema.yaml",
+      "exists": true
+    },
+    "extraction": {
+      "path": "runs/extraction/extraction_round_0.json",
+      "exists": true
+    },
+    "extraction_checkpoint": {
+      "path": "runs/extraction/extraction_round_0_checkpoint.json",
+      "exists": true
+    },
+    "extraction_errors": {
+      "path": "runs/extraction/extraction_round_0_errors.json",
+      "exists": false
+    },
+    "graph_dir": {
+      "path": "runs/retrieval/graph_round_0",
+      "exists": true
+    },
+    "retrieval": {
+      "path": "runs/retrieval/retrieval_round_0.json",
+      "exists": true
+    },
+    "retrieval_reader_checkpoint": {
+      "path": "runs/retrieval/retrieval_reader_round_0_checkpoint.json",
+      "exists": false
+    },
+    "retrieval_reader_errors": {
+      "path": "runs/retrieval/retrieval_reader_round_0_errors.json",
+      "exists": false
+    },
+    "reader_verdicts": {
+      "path": "runs/measurement/reader_verdicts_round_0.json",
+      "exists": true
+    },
+    "sufficiency": {
+      "path": "runs/sufficiency/sufficiency_round_0.json",
+      "exists": true
+    },
+    "critic_signals": {
+      "path": "runs/coverage_critic/signals_round_0.json",
+      "exists": true
+    },
+    "critic_clusters": {
+      "path": "runs/coverage_critic/clusters_round_0.json",
+      "exists": true
+    },
+    "refiner_cluster_outputs": {
+      "path": "runs/refiner/cluster_outputs_round_0.json",
+      "exists": true
+    },
+    "refiner_cluster_metadata": {
+      "path": "runs/refiner/cluster_outputs_round_0_metadata.json",
+      "exists": true
+    },
+    "refiner_errors": {
+      "path": "runs/refiner/errors_round_0.json",
+      "exists": true
+    },
+    "refiner_raw_responses": {
+      "path": "runs/refiner/raw_responses_round_0.json",
+      "exists": true
+    },
+    "refiner_invalid_proposals": {
+      "path": "runs/refiner/invalid_proposals_round_0.json",
+      "exists": true
+    },
+    "refiner_proposals": {
+      "path": "runs/refiner/proposals_round_0.json",
+      "exists": true
+    },
+    "validator_decisions": {
+      "path": "runs/refiner/validator_decisions_round_0.json",
+      "exists": true
+    },
+    "validator_decisions_metadata": {
+      "path": "runs/refiner/validator_decisions_round_0_metadata.json",
+      "exists": true
+    },
+    "proposal_decisions": {
+      "path": "runs/refiner/proposal_decisions_round_0.json",
+      "exists": true
+    },
+    "matches": {
+      "path": "runs/measurement/matches_round_0.json",
+      "exists": true
+    },
+    "severity": {
+      "path": "runs/measurement/severity_round_0.json",
+      "exists": true
+    },
+    "states": {
+      "path": "runs/measurement/states_round_0.json",
+      "exists": true
+    }
+  }
+}

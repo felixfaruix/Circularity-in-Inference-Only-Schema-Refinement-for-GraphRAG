@@ -1,0 +1,34 @@
+[
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "Person",
+    "relation": "child_of",
+    "object_type": "Person",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "person",
+    "cluster_hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person child",
+    "question_ids": [
+      "265ecb900bdb11eba7f7acde48001122",
+      "f8eac06e0bdb11eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "subject_type": "EducationalInstitution",
+    "relation": "located_in",
+    "object_type": "Location",
+    "cluster_failure_shape": "person_attribute",
+    "cluster_answer_focus": "place",
+    "cluster_hop_pattern": "attribute_of_intermediate",
+    "cluster_label": "person education location",
+    "question_ids": [
+      "35feba140bdc11eba7f7acde48001122",
+      "4b70a76c0bdd11eba7f7acde48001122"
+    ],
+    "model_id": "gemini-3.1-pro-preview",
+    "prompt_sha256": "7d789fb8d45b05caa9230b94e8db67bdcd247bd69dd16794a1702554dd6f0290"
+  }
+]

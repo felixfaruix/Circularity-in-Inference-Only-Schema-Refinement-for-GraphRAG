@@ -1,0 +1,1317 @@
+{
+  "entity_concepts": {
+    "album": {
+      "count": 232
+    },
+    "award": {
+      "count": 305
+    },
+    "book": {
+      "count": 193
+    },
+    "building": {
+      "count": 8
+    },
+    "character": {
+      "count": 7
+    },
+    "date": {
+      "count": 1
+    },
+    "educationalinstitution": {
+      "count": 38
+    },
+    "event": {
+      "count": 104
+    },
+    "family": {
+      "count": 15
+    },
+    "film": {
+      "count": 545
+    },
+    "genre": {
+      "count": 1
+    },
+    "instrument": {
+      "count": 1
+    },
+    "invention": {
+      "count": 2
+    },
+    "language": {
+      "count": 1
+    },
+    "location": {
+      "count": 408
+    },
+    "musicgroup": {
+      "count": 58
+    },
+    "organization": {
+      "count": 489
+    },
+    "person": {
+      "count": 547
+    },
+    "play": {
+      "count": 62
+    },
+    "politicalparty": {
+      "count": 6
+    },
+    "publication": {
+      "count": 14
+    },
+    "role": {
+      "count": 12
+    },
+    "song": {
+      "count": 300
+    },
+    "sportsteam": {
+      "count": 17
+    },
+    "televisionseries": {
+      "count": 73
+    },
+    "videogame": {
+      "count": 4
+    },
+    "work": {
+      "count": 96
+    }
+  },
+  "relation_concepts": {
+    "acted in | film | person": {
+      "count": 21,
+      "relation": "acted in",
+      "subject_concept": "film",
+      "object_concept": "person"
+    },
+    "acted in | person | character": {
+      "count": 1,
+      "relation": "acted in",
+      "subject_concept": "person",
+      "object_concept": "character"
+    },
+    "acted in | person | film": {
+      "count": 486,
+      "relation": "acted in",
+      "subject_concept": "person",
+      "object_concept": "film"
+    },
+    "acted in | person | role": {
+      "count": 4,
+      "relation": "acted in",
+      "subject_concept": "person",
+      "object_concept": "role"
+    },
+    "acted in | person | televisionseries": {
+      "count": 6,
+      "relation": "acted in",
+      "subject_concept": "person",
+      "object_concept": "televisionseries"
+    },
+    "acted in | person | work": {
+      "count": 3,
+      "relation": "acted in",
+      "subject_concept": "person",
+      "object_concept": "work"
+    },
+    "acted in | song | televisionseries": {
+      "count": 1,
+      "relation": "acted in",
+      "subject_concept": "song",
+      "object_concept": "televisionseries"
+    },
+    "adapted from | book | film": {
+      "count": 1,
+      "relation": "adapted from",
+      "subject_concept": "book",
+      "object_concept": "film"
+    },
+    "adapted from | film | album": {
+      "count": 1,
+      "relation": "adapted from",
+      "subject_concept": "film",
+      "object_concept": "album"
+    },
+    "adapted from | film | book": {
+      "count": 122,
+      "relation": "adapted from",
+      "subject_concept": "film",
+      "object_concept": "book"
+    },
+    "adapted from | film | film": {
+      "count": 18,
+      "relation": "adapted from",
+      "subject_concept": "film",
+      "object_concept": "film"
+    },
+    "adapted from | film | play": {
+      "count": 37,
+      "relation": "adapted from",
+      "subject_concept": "film",
+      "object_concept": "play"
+    },
+    "adapted from | film | song": {
+      "count": 2,
+      "relation": "adapted from",
+      "subject_concept": "film",
+      "object_concept": "song"
+    },
+    "adapted from | film | work": {
+      "count": 44,
+      "relation": "adapted from",
+      "subject_concept": "film",
+      "object_concept": "work"
+    },
+    "born in | person | date": {
+      "count": 1,
+      "relation": "born in",
+      "subject_concept": "person",
+      "object_concept": "date"
+    },
+    "born in | person | location": {
+      "count": 320,
+      "relation": "born in",
+      "subject_concept": "person",
+      "object_concept": "location"
+    },
+    "child of | person | person": {
+      "count": 252,
+      "relation": "child of",
+      "subject_concept": "person",
+      "object_concept": "person"
+    },
+    "cinematographer of | person | film": {
+      "count": 1,
+      "relation": "cinematographer of",
+      "subject_concept": "person",
+      "object_concept": "film"
+    },
+    "climbed | person | location": {
+      "count": 1,
+      "relation": "climbed",
+      "subject_concept": "person",
+      "object_concept": "location"
+    },
+    "collaborated with | person | person": {
+      "count": 9,
+      "relation": "collaborated with",
+      "subject_concept": "person",
+      "object_concept": "person"
+    },
+    "composed by | film | person": {
+      "count": 1,
+      "relation": "composed by",
+      "subject_concept": "film",
+      "object_concept": "person"
+    },
+    "composed by | person | album": {
+      "count": 1,
+      "relation": "composed by",
+      "subject_concept": "person",
+      "object_concept": "album"
+    },
+    "composed by | person | film": {
+      "count": 37,
+      "relation": "composed by",
+      "subject_concept": "person",
+      "object_concept": "film"
+    },
+    "composed by | person | play": {
+      "count": 1,
+      "relation": "composed by",
+      "subject_concept": "person",
+      "object_concept": "play"
+    },
+    "composed by | person | song": {
+      "count": 53,
+      "relation": "composed by",
+      "subject_concept": "person",
+      "object_concept": "song"
+    },
+    "composed by | person | televisionseries": {
+      "count": 1,
+      "relation": "composed by",
+      "subject_concept": "person",
+      "object_concept": "televisionseries"
+    },
+    "composed by | person | work": {
+      "count": 10,
+      "relation": "composed by",
+      "subject_concept": "person",
+      "object_concept": "work"
+    },
+    "created by | album | musicgroup": {
+      "count": 1,
+      "relation": "created by",
+      "subject_concept": "album",
+      "object_concept": "musicgroup"
+    },
+    "created by | film | organization": {
+      "count": 1,
+      "relation": "created by",
+      "subject_concept": "film",
+      "object_concept": "organization"
+    },
+    "created by | organization | person": {
+      "count": 1,
+      "relation": "created by",
+      "subject_concept": "organization",
+      "object_concept": "person"
+    },
+    "created by | person | building": {
+      "count": 2,
+      "relation": "created by",
+      "subject_concept": "person",
+      "object_concept": "building"
+    },
+    "created by | person | character": {
+      "count": 3,
+      "relation": "created by",
+      "subject_concept": "person",
+      "object_concept": "character"
+    },
+    "created by | person | invention": {
+      "count": 2,
+      "relation": "created by",
+      "subject_concept": "person",
+      "object_concept": "invention"
+    },
+    "created by | person | location": {
+      "count": 1,
+      "relation": "created by",
+      "subject_concept": "person",
+      "object_concept": "location"
+    },
+    "created by | person | televisionseries": {
+      "count": 7,
+      "relation": "created by",
+      "subject_concept": "person",
+      "object_concept": "televisionseries"
+    },
+    "created by | person | videogame": {
+      "count": 1,
+      "relation": "created by",
+      "subject_concept": "person",
+      "object_concept": "videogame"
+    },
+    "created by | person | work": {
+      "count": 4,
+      "relation": "created by",
+      "subject_concept": "person",
+      "object_concept": "work"
+    },
+    "created by | publication | person": {
+      "count": 1,
+      "relation": "created by",
+      "subject_concept": "publication",
+      "object_concept": "person"
+    },
+    "created by | song | person": {
+      "count": 1,
+      "relation": "created by",
+      "subject_concept": "song",
+      "object_concept": "person"
+    },
+    "created by | videogame | person": {
+      "count": 1,
+      "relation": "created by",
+      "subject_concept": "videogame",
+      "object_concept": "person"
+    },
+    "decorated with | person | award": {
+      "count": 1,
+      "relation": "decorated with",
+      "subject_concept": "person",
+      "object_concept": "award"
+    },
+    "died in | person | event": {
+      "count": 2,
+      "relation": "died in",
+      "subject_concept": "person",
+      "object_concept": "event"
+    },
+    "died in | person | location": {
+      "count": 181,
+      "relation": "died in",
+      "subject_concept": "person",
+      "object_concept": "location"
+    },
+    "directed by | film | person": {
+      "count": 57,
+      "relation": "directed by",
+      "subject_concept": "film",
+      "object_concept": "person"
+    },
+    "directed by | person | film": {
+      "count": 485,
+      "relation": "directed by",
+      "subject_concept": "person",
+      "object_concept": "film"
+    },
+    "directed by | person | organization": {
+      "count": 2,
+      "relation": "directed by",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "directed by | person | televisionseries": {
+      "count": 1,
+      "relation": "directed by",
+      "subject_concept": "person",
+      "object_concept": "televisionseries"
+    },
+    "directed by | person | work": {
+      "count": 2,
+      "relation": "directed by",
+      "subject_concept": "person",
+      "object_concept": "work"
+    },
+    "donated to | person | organization": {
+      "count": 1,
+      "relation": "donated to",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "edited by | person | film": {
+      "count": 2,
+      "relation": "edited by",
+      "subject_concept": "person",
+      "object_concept": "film"
+    },
+    "edited by | person | organization": {
+      "count": 1,
+      "relation": "edited by",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "edited by | person | publication": {
+      "count": 3,
+      "relation": "edited by",
+      "subject_concept": "person",
+      "object_concept": "publication"
+    },
+    "edited by | person | work": {
+      "count": 2,
+      "relation": "edited by",
+      "subject_concept": "person",
+      "object_concept": "work"
+    },
+    "edited by | publication | person": {
+      "count": 1,
+      "relation": "edited by",
+      "subject_concept": "publication",
+      "object_concept": "person"
+    },
+    "educated at | person | educationalinstitution": {
+      "count": 37,
+      "relation": "educated at",
+      "subject_concept": "person",
+      "object_concept": "educationalinstitution"
+    },
+    "educated at | person | location": {
+      "count": 1,
+      "relation": "educated at",
+      "subject_concept": "person",
+      "object_concept": "location"
+    },
+    "educated at | person | organization": {
+      "count": 39,
+      "relation": "educated at",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "employed by | person | educationalinstitution": {
+      "count": 3,
+      "relation": "employed by",
+      "subject_concept": "person",
+      "object_concept": "educationalinstitution"
+    },
+    "employed by | person | event": {
+      "count": 2,
+      "relation": "employed by",
+      "subject_concept": "person",
+      "object_concept": "event"
+    },
+    "employed by | person | organization": {
+      "count": 26,
+      "relation": "employed by",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "employed by | person | person": {
+      "count": 1,
+      "relation": "employed by",
+      "subject_concept": "person",
+      "object_concept": "person"
+    },
+    "employed by | person | role": {
+      "count": 2,
+      "relation": "employed by",
+      "subject_concept": "person",
+      "object_concept": "role"
+    },
+    "featured in | album | song": {
+      "count": 1,
+      "relation": "featured in",
+      "subject_concept": "album",
+      "object_concept": "song"
+    },
+    "featured in | film | event": {
+      "count": 14,
+      "relation": "featured in",
+      "subject_concept": "film",
+      "object_concept": "event"
+    },
+    "featured in | film | person": {
+      "count": 1,
+      "relation": "featured in",
+      "subject_concept": "film",
+      "object_concept": "person"
+    },
+    "featured in | film | song": {
+      "count": 1,
+      "relation": "featured in",
+      "subject_concept": "film",
+      "object_concept": "song"
+    },
+    "featured in | person | song": {
+      "count": 1,
+      "relation": "featured in",
+      "subject_concept": "person",
+      "object_concept": "song"
+    },
+    "featured in | person | televisionseries": {
+      "count": 8,
+      "relation": "featured in",
+      "subject_concept": "person",
+      "object_concept": "televisionseries"
+    },
+    "featured in | song | album": {
+      "count": 41,
+      "relation": "featured in",
+      "subject_concept": "song",
+      "object_concept": "album"
+    },
+    "featured in | song | film": {
+      "count": 11,
+      "relation": "featured in",
+      "subject_concept": "song",
+      "object_concept": "film"
+    },
+    "featured in | song | person": {
+      "count": 2,
+      "relation": "featured in",
+      "subject_concept": "song",
+      "object_concept": "person"
+    },
+    "featured in | televisionseries | person": {
+      "count": 1,
+      "relation": "featured in",
+      "subject_concept": "televisionseries",
+      "object_concept": "person"
+    },
+    "featured in | work | album": {
+      "count": 1,
+      "relation": "featured in",
+      "subject_concept": "work",
+      "object_concept": "album"
+    },
+    "featured in | work | book": {
+      "count": 1,
+      "relation": "featured in",
+      "subject_concept": "work",
+      "object_concept": "book"
+    },
+    "filmed in | film | location": {
+      "count": 21,
+      "relation": "filmed in",
+      "subject_concept": "film",
+      "object_concept": "location"
+    },
+    "filmed in | film | organization": {
+      "count": 2,
+      "relation": "filmed in",
+      "subject_concept": "film",
+      "object_concept": "organization"
+    },
+    "founded by | organization | person": {
+      "count": 3,
+      "relation": "founded by",
+      "subject_concept": "organization",
+      "object_concept": "person"
+    },
+    "founded by | person | award": {
+      "count": 1,
+      "relation": "founded by",
+      "subject_concept": "person",
+      "object_concept": "award"
+    },
+    "founded by | person | educationalinstitution": {
+      "count": 1,
+      "relation": "founded by",
+      "subject_concept": "person",
+      "object_concept": "educationalinstitution"
+    },
+    "founded by | person | location": {
+      "count": 4,
+      "relation": "founded by",
+      "subject_concept": "person",
+      "object_concept": "location"
+    },
+    "founded by | person | musicgroup": {
+      "count": 5,
+      "relation": "founded by",
+      "subject_concept": "person",
+      "object_concept": "musicgroup"
+    },
+    "founded by | person | organization": {
+      "count": 80,
+      "relation": "founded by",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "founded by | person | publication": {
+      "count": 2,
+      "relation": "founded by",
+      "subject_concept": "person",
+      "object_concept": "publication"
+    },
+    "founded by | publication | person": {
+      "count": 1,
+      "relation": "founded by",
+      "subject_concept": "publication",
+      "object_concept": "person"
+    },
+    "founded in | musicgroup | location": {
+      "count": 1,
+      "relation": "founded in",
+      "subject_concept": "musicgroup",
+      "object_concept": "location"
+    },
+    "founded in | organization | location": {
+      "count": 1,
+      "relation": "founded in",
+      "subject_concept": "organization",
+      "object_concept": "location"
+    },
+    "funded by | film | organization": {
+      "count": 1,
+      "relation": "funded by",
+      "subject_concept": "film",
+      "object_concept": "organization"
+    },
+    "funded by | person | organization": {
+      "count": 1,
+      "relation": "funded by",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "influenced by | film | work": {
+      "count": 1,
+      "relation": "influenced by",
+      "subject_concept": "film",
+      "object_concept": "work"
+    },
+    "influenced by | person | person": {
+      "count": 1,
+      "relation": "influenced by",
+      "subject_concept": "person",
+      "object_concept": "person"
+    },
+    "influenced by | person | work": {
+      "count": 1,
+      "relation": "influenced by",
+      "subject_concept": "person",
+      "object_concept": "work"
+    },
+    "led | person | building": {
+      "count": 1,
+      "relation": "led",
+      "subject_concept": "person",
+      "object_concept": "building"
+    },
+    "led | person | location": {
+      "count": 4,
+      "relation": "led",
+      "subject_concept": "person",
+      "object_concept": "location"
+    },
+    "led | person | organization": {
+      "count": 5,
+      "relation": "led",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "led | person | politicalparty": {
+      "count": 1,
+      "relation": "led",
+      "subject_concept": "person",
+      "object_concept": "politicalparty"
+    },
+    "located in | building | location": {
+      "count": 2,
+      "relation": "located in",
+      "subject_concept": "building",
+      "object_concept": "location"
+    },
+    "located in | educationalinstitution | location": {
+      "count": 2,
+      "relation": "located in",
+      "subject_concept": "educationalinstitution",
+      "object_concept": "location"
+    },
+    "located in | film | location": {
+      "count": 1,
+      "relation": "located in",
+      "subject_concept": "film",
+      "object_concept": "location"
+    },
+    "located in | location | location": {
+      "count": 3,
+      "relation": "located in",
+      "subject_concept": "location",
+      "object_concept": "location"
+    },
+    "located in | organization | location": {
+      "count": 13,
+      "relation": "located in",
+      "subject_concept": "organization",
+      "object_concept": "location"
+    },
+    "located in | person | location": {
+      "count": 1,
+      "relation": "located in",
+      "subject_concept": "person",
+      "object_concept": "location"
+    },
+    "member of | film | event": {
+      "count": 9,
+      "relation": "member of",
+      "subject_concept": "film",
+      "object_concept": "event"
+    },
+    "member of | musicgroup | organization": {
+      "count": 1,
+      "relation": "member of",
+      "subject_concept": "musicgroup",
+      "object_concept": "organization"
+    },
+    "member of | organization | organization": {
+      "count": 1,
+      "relation": "member of",
+      "subject_concept": "organization",
+      "object_concept": "organization"
+    },
+    "member of | person | building": {
+      "count": 1,
+      "relation": "member of",
+      "subject_concept": "person",
+      "object_concept": "building"
+    },
+    "member of | person | event": {
+      "count": 34,
+      "relation": "member of",
+      "subject_concept": "person",
+      "object_concept": "event"
+    },
+    "member of | person | family": {
+      "count": 12,
+      "relation": "member of",
+      "subject_concept": "person",
+      "object_concept": "family"
+    },
+    "member of | person | musicgroup": {
+      "count": 31,
+      "relation": "member of",
+      "subject_concept": "person",
+      "object_concept": "musicgroup"
+    },
+    "member of | person | organization": {
+      "count": 174,
+      "relation": "member of",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "member of | person | politicalparty": {
+      "count": 5,
+      "relation": "member of",
+      "subject_concept": "person",
+      "object_concept": "politicalparty"
+    },
+    "member of | person | sportsteam": {
+      "count": 1,
+      "relation": "member of",
+      "subject_concept": "person",
+      "object_concept": "sportsteam"
+    },
+    "mentored by | person | person": {
+      "count": 9,
+      "relation": "mentored by",
+      "subject_concept": "person",
+      "object_concept": "person"
+    },
+    "owned by | organization | organization": {
+      "count": 1,
+      "relation": "owned by",
+      "subject_concept": "organization",
+      "object_concept": "organization"
+    },
+    "owned by | organization | person": {
+      "count": 1,
+      "relation": "owned by",
+      "subject_concept": "organization",
+      "object_concept": "person"
+    },
+    "owned by | person | organization": {
+      "count": 1,
+      "relation": "owned by",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "parent of | person | person": {
+      "count": 52,
+      "relation": "parent of",
+      "subject_concept": "person",
+      "object_concept": "person"
+    },
+    "performed by | album | musicgroup": {
+      "count": 1,
+      "relation": "performed by",
+      "subject_concept": "album",
+      "object_concept": "musicgroup"
+    },
+    "performed by | musicgroup | song": {
+      "count": 1,
+      "relation": "performed by",
+      "subject_concept": "musicgroup",
+      "object_concept": "song"
+    },
+    "performed by | musicgroup | televisionseries": {
+      "count": 1,
+      "relation": "performed by",
+      "subject_concept": "musicgroup",
+      "object_concept": "televisionseries"
+    },
+    "performed by | organization | song": {
+      "count": 2,
+      "relation": "performed by",
+      "subject_concept": "organization",
+      "object_concept": "song"
+    },
+    "performed by | person | album": {
+      "count": 3,
+      "relation": "performed by",
+      "subject_concept": "person",
+      "object_concept": "album"
+    },
+    "performed by | person | character": {
+      "count": 2,
+      "relation": "performed by",
+      "subject_concept": "person",
+      "object_concept": "character"
+    },
+    "performed by | person | event": {
+      "count": 1,
+      "relation": "performed by",
+      "subject_concept": "person",
+      "object_concept": "event"
+    },
+    "performed by | person | organization": {
+      "count": 3,
+      "relation": "performed by",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "performed by | person | play": {
+      "count": 1,
+      "relation": "performed by",
+      "subject_concept": "person",
+      "object_concept": "play"
+    },
+    "performed by | person | song": {
+      "count": 47,
+      "relation": "performed by",
+      "subject_concept": "person",
+      "object_concept": "song"
+    },
+    "performed by | person | work": {
+      "count": 1,
+      "relation": "performed by",
+      "subject_concept": "person",
+      "object_concept": "work"
+    },
+    "performed by | song | album": {
+      "count": 3,
+      "relation": "performed by",
+      "subject_concept": "song",
+      "object_concept": "album"
+    },
+    "performed by | song | musicgroup": {
+      "count": 10,
+      "relation": "performed by",
+      "subject_concept": "song",
+      "object_concept": "musicgroup"
+    },
+    "performed by | song | organization": {
+      "count": 1,
+      "relation": "performed by",
+      "subject_concept": "song",
+      "object_concept": "organization"
+    },
+    "performed by | song | person": {
+      "count": 21,
+      "relation": "performed by",
+      "subject_concept": "song",
+      "object_concept": "person"
+    },
+    "played for | person | instrument": {
+      "count": 1,
+      "relation": "played for",
+      "subject_concept": "person",
+      "object_concept": "instrument"
+    },
+    "played for | person | organization": {
+      "count": 43,
+      "relation": "played for",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "played for | person | role": {
+      "count": 5,
+      "relation": "played for",
+      "subject_concept": "person",
+      "object_concept": "role"
+    },
+    "played for | person | sportsteam": {
+      "count": 14,
+      "relation": "played for",
+      "subject_concept": "person",
+      "object_concept": "sportsteam"
+    },
+    "produced by | film | organization": {
+      "count": 25,
+      "relation": "produced by",
+      "subject_concept": "film",
+      "object_concept": "organization"
+    },
+    "produced by | film | person": {
+      "count": 21,
+      "relation": "produced by",
+      "subject_concept": "film",
+      "object_concept": "person"
+    },
+    "produced by | organization | film": {
+      "count": 29,
+      "relation": "produced by",
+      "subject_concept": "organization",
+      "object_concept": "film"
+    },
+    "produced by | organization | televisionseries": {
+      "count": 1,
+      "relation": "produced by",
+      "subject_concept": "organization",
+      "object_concept": "televisionseries"
+    },
+    "produced by | person | album": {
+      "count": 5,
+      "relation": "produced by",
+      "subject_concept": "person",
+      "object_concept": "album"
+    },
+    "produced by | person | film": {
+      "count": 167,
+      "relation": "produced by",
+      "subject_concept": "person",
+      "object_concept": "film"
+    },
+    "produced by | person | song": {
+      "count": 21,
+      "relation": "produced by",
+      "subject_concept": "person",
+      "object_concept": "song"
+    },
+    "produced by | person | televisionseries": {
+      "count": 2,
+      "relation": "produced by",
+      "subject_concept": "person",
+      "object_concept": "televisionseries"
+    },
+    "produced by | song | person": {
+      "count": 4,
+      "relation": "produced by",
+      "subject_concept": "song",
+      "object_concept": "person"
+    },
+    "produced by | work | organization": {
+      "count": 1,
+      "relation": "produced by",
+      "subject_concept": "work",
+      "object_concept": "organization"
+    },
+    "produces genre | person | genre": {
+      "count": 1,
+      "relation": "produces genre",
+      "subject_concept": "person",
+      "object_concept": "genre"
+    },
+    "relative of | person | person": {
+      "count": 1,
+      "relation": "relative of",
+      "subject_concept": "person",
+      "object_concept": "person"
+    },
+    "released by | album | organization": {
+      "count": 9,
+      "relation": "released by",
+      "subject_concept": "album",
+      "object_concept": "organization"
+    },
+    "released by | book | organization": {
+      "count": 2,
+      "relation": "released by",
+      "subject_concept": "book",
+      "object_concept": "organization"
+    },
+    "released by | film | event": {
+      "count": 1,
+      "relation": "released by",
+      "subject_concept": "film",
+      "object_concept": "event"
+    },
+    "released by | film | location": {
+      "count": 1,
+      "relation": "released by",
+      "subject_concept": "film",
+      "object_concept": "location"
+    },
+    "released by | film | organization": {
+      "count": 140,
+      "relation": "released by",
+      "subject_concept": "film",
+      "object_concept": "organization"
+    },
+    "released by | musicgroup | album": {
+      "count": 4,
+      "relation": "released by",
+      "subject_concept": "musicgroup",
+      "object_concept": "album"
+    },
+    "released by | musicgroup | song": {
+      "count": 3,
+      "relation": "released by",
+      "subject_concept": "musicgroup",
+      "object_concept": "song"
+    },
+    "released by | organization | album": {
+      "count": 1,
+      "relation": "released by",
+      "subject_concept": "organization",
+      "object_concept": "album"
+    },
+    "released by | organization | book": {
+      "count": 2,
+      "relation": "released by",
+      "subject_concept": "organization",
+      "object_concept": "book"
+    },
+    "released by | organization | film": {
+      "count": 8,
+      "relation": "released by",
+      "subject_concept": "organization",
+      "object_concept": "film"
+    },
+    "released by | organization | song": {
+      "count": 3,
+      "relation": "released by",
+      "subject_concept": "organization",
+      "object_concept": "song"
+    },
+    "released by | organization | videogame": {
+      "count": 1,
+      "relation": "released by",
+      "subject_concept": "organization",
+      "object_concept": "videogame"
+    },
+    "released by | organization | work": {
+      "count": 2,
+      "relation": "released by",
+      "subject_concept": "organization",
+      "object_concept": "work"
+    },
+    "released by | person | album": {
+      "count": 23,
+      "relation": "released by",
+      "subject_concept": "person",
+      "object_concept": "album"
+    },
+    "released by | person | book": {
+      "count": 2,
+      "relation": "released by",
+      "subject_concept": "person",
+      "object_concept": "book"
+    },
+    "released by | person | song": {
+      "count": 2,
+      "relation": "released by",
+      "subject_concept": "person",
+      "object_concept": "song"
+    },
+    "released by | person | work": {
+      "count": 2,
+      "relation": "released by",
+      "subject_concept": "person",
+      "object_concept": "work"
+    },
+    "released by | publication | location": {
+      "count": 3,
+      "relation": "released by",
+      "subject_concept": "publication",
+      "object_concept": "location"
+    },
+    "released by | publication | organization": {
+      "count": 1,
+      "relation": "released by",
+      "subject_concept": "publication",
+      "object_concept": "organization"
+    },
+    "released by | song | album": {
+      "count": 26,
+      "relation": "released by",
+      "subject_concept": "song",
+      "object_concept": "album"
+    },
+    "released by | song | musicgroup": {
+      "count": 1,
+      "relation": "released by",
+      "subject_concept": "song",
+      "object_concept": "musicgroup"
+    },
+    "released by | song | organization": {
+      "count": 8,
+      "relation": "released by",
+      "subject_concept": "song",
+      "object_concept": "organization"
+    },
+    "released by | song | person": {
+      "count": 1,
+      "relation": "released by",
+      "subject_concept": "song",
+      "object_concept": "person"
+    },
+    "released by | videogame | organization": {
+      "count": 2,
+      "relation": "released by",
+      "subject_concept": "videogame",
+      "object_concept": "organization"
+    },
+    "represented | person | location": {
+      "count": 1,
+      "relation": "represented",
+      "subject_concept": "person",
+      "object_concept": "location"
+    },
+    "resides in | person | location": {
+      "count": 15,
+      "relation": "resides in",
+      "subject_concept": "person",
+      "object_concept": "location"
+    },
+    "sampled | song | song": {
+      "count": 3,
+      "relation": "sampled",
+      "subject_concept": "song",
+      "object_concept": "song"
+    },
+    "sequel to | book | book": {
+      "count": 1,
+      "relation": "sequel to",
+      "subject_concept": "book",
+      "object_concept": "book"
+    },
+    "sequel to | film | film": {
+      "count": 28,
+      "relation": "sequel to",
+      "subject_concept": "film",
+      "object_concept": "film"
+    },
+    "sequel to | person | person": {
+      "count": 20,
+      "relation": "sequel to",
+      "subject_concept": "person",
+      "object_concept": "person"
+    },
+    "sibling of | person | person": {
+      "count": 26,
+      "relation": "sibling of",
+      "subject_concept": "person",
+      "object_concept": "person"
+    },
+    "spouse of | person | person": {
+      "count": 283,
+      "relation": "spouse of",
+      "subject_concept": "person",
+      "object_concept": "person"
+    },
+    "subsidiary of | organization | organization": {
+      "count": 3,
+      "relation": "subsidiary of",
+      "subject_concept": "organization",
+      "object_concept": "organization"
+    },
+    "subsidiary of | song | album": {
+      "count": 2,
+      "relation": "subsidiary of",
+      "subject_concept": "song",
+      "object_concept": "album"
+    },
+    "track on | song | album": {
+      "count": 28,
+      "relation": "track on",
+      "subject_concept": "song",
+      "object_concept": "album"
+    },
+    "tributary of | location | location": {
+      "count": 4,
+      "relation": "tributary of",
+      "subject_concept": "location",
+      "object_concept": "location"
+    },
+    "won | book | award": {
+      "count": 2,
+      "relation": "won",
+      "subject_concept": "book",
+      "object_concept": "award"
+    },
+    "won | film | award": {
+      "count": 57,
+      "relation": "won",
+      "subject_concept": "film",
+      "object_concept": "award"
+    },
+    "won | musicgroup | award": {
+      "count": 2,
+      "relation": "won",
+      "subject_concept": "musicgroup",
+      "object_concept": "award"
+    },
+    "won | organization | award": {
+      "count": 1,
+      "relation": "won",
+      "subject_concept": "organization",
+      "object_concept": "award"
+    },
+    "won | person | award": {
+      "count": 231,
+      "relation": "won",
+      "subject_concept": "person",
+      "object_concept": "award"
+    },
+    "won | person | event": {
+      "count": 3,
+      "relation": "won",
+      "subject_concept": "person",
+      "object_concept": "event"
+    },
+    "won | person | organization": {
+      "count": 4,
+      "relation": "won",
+      "subject_concept": "person",
+      "object_concept": "organization"
+    },
+    "won | song | award": {
+      "count": 7,
+      "relation": "won",
+      "subject_concept": "song",
+      "object_concept": "award"
+    },
+    "won | work | award": {
+      "count": 1,
+      "relation": "won",
+      "subject_concept": "work",
+      "object_concept": "award"
+    },
+    "works in | person | location": {
+      "count": 3,
+      "relation": "works in",
+      "subject_concept": "person",
+      "object_concept": "location"
+    },
+    "written by | book | person": {
+      "count": 9,
+      "relation": "written by",
+      "subject_concept": "book",
+      "object_concept": "person"
+    },
+    "written by | film | person": {
+      "count": 16,
+      "relation": "written by",
+      "subject_concept": "film",
+      "object_concept": "person"
+    },
+    "written by | person | book": {
+      "count": 84,
+      "relation": "written by",
+      "subject_concept": "person",
+      "object_concept": "book"
+    },
+    "written by | person | film": {
+      "count": 158,
+      "relation": "written by",
+      "subject_concept": "person",
+      "object_concept": "film"
+    },
+    "written by | person | play": {
+      "count": 6,
+      "relation": "written by",
+      "subject_concept": "person",
+      "object_concept": "play"
+    },
+    "written by | person | publication": {
+      "count": 1,
+      "relation": "written by",
+      "subject_concept": "person",
+      "object_concept": "publication"
+    },
+    "written by | person | song": {
+      "count": 96,
+      "relation": "written by",
+      "subject_concept": "person",
+      "object_concept": "song"
+    },
+    "written by | person | work": {
+      "count": 38,
+      "relation": "written by",
+      "subject_concept": "person",
+      "object_concept": "work"
+    },
+    "written by | song | album": {
+      "count": 1,
+      "relation": "written by",
+      "subject_concept": "song",
+      "object_concept": "album"
+    },
+    "written by | song | film": {
+      "count": 1,
+      "relation": "written by",
+      "subject_concept": "song",
+      "object_concept": "film"
+    },
+    "written by | song | person": {
+      "count": 39,
+      "relation": "written by",
+      "subject_concept": "song",
+      "object_concept": "person"
+    },
+    "written by | work | person": {
+      "count": 2,
+      "relation": "written by",
+      "subject_concept": "work",
+      "object_concept": "person"
+    }
+  }
+}

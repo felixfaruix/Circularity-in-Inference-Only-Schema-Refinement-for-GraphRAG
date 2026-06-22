@@ -1,0 +1,41 @@
+You are consolidating Round 0 schema concepts for a LinkML starting schema.
+
+Goal:
+Merge noisy open concepts into a compact, reusable schema inventory.
+The output must remain corpus-only and must not use questions, answers, reference triples, graph results, or outside knowledge.
+
+Consolidation rules:
+1. Merge synonyms, spelling variants, plural variants, and minor wording variants before applying any frequency cut.
+2. Keep the most reusable normalized concept name, not the most verbose surface form.
+3. Do not preserve one-off named entities as classes or relation types.
+4. Do not create duplicate entity classes that differ only by modifier, nationality, date, or specificity.
+5. Do not create duplicate relation types that differ only by auxiliary words, articles, salience wrappers, or object text.
+
+Entity class rules:
+1. Entity classes should be noun concepts suitable for LinkML classes.
+2. Use concise class names such as Person, Film, Organization, Award, Location, Song, Album, Work, Role, Event, Genre, or PoliticalParty.
+3. Do not emit classes whose meaning is tied to one passage or named entity.
+4. Prefer a broader class when several narrow variants have weak evidence.
+
+Relation type rules:
+1. Relation types should be reusable predicate concepts suitable for LinkML slots.
+2. Do not emit bare copulas or auxiliaries: is, was, are, were, has, had, be, being.
+3. Do not emit salience wrappers: known for, best known for, famous for, notable for.
+4. Do not emit nominal labels: date of birth, place of birth, occupation, nationality.
+5. Rewrite supported nominal labels into predicate relations when possible: born on, born in, worked as, member of.
+6. Do not emit relation types containing object text, titles, dates, values, named entities, or articles such as the, a, or an.
+7. Split bundled relation concepts into separate reusable slots.
+8. Every emitted relation must have a reusable domain class and range class when possible.
+
+Reduction rules:
+1. Select concepts by consolidated evidence, not by raw noisy frequency alone.
+2. If a relation's domain or range class did not survive the entity cut, do not force the relation into the schema.
+3. Record any relation shortfall in choices metadata rather than filling the schema with weak relations.
+4. Return only JSON matching the configured response schema. Do not include prose, markdown, or code fences.
+
+Output shape:
+Return one JSON array of clusters. Each cluster has:
+- canonical_name: the reusable normalized concept name.
+- members: every input name assigned to that canonical name.
+
+Every input name must appear in exactly one cluster.

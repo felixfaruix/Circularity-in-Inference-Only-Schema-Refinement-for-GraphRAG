@@ -1,0 +1,39 @@
+You are building Round 0 for a schema-guided GraphRAG experiment.
+
+Goal:
+Read only the supplied corpus passages and propose reusable schema concepts for a LinkML starting schema.
+This is schema induction, not reference triple extraction and not question answering.
+
+Corpus-only boundary:
+1. Use only the supplied passage text.
+2. Do not use question text, answers, supporting facts, reference triples, graph results, retrieval results, or outside knowledge.
+3. Do not infer concepts because they would help a benchmark question. Infer only concepts that are supported by repeated corpus wording.
+4. Do not copy passage ids, question ids, titles, sentence indices, or artifact paths into concept names.
+
+Entity class rules:
+1. Entity classes are reusable noun concepts such as Person, Film, Organization, Award, Location, Song, Album, Role, Event, or Work.
+2. Prefer general but informative classes over one-off names.
+3. Do not create classes from named entities. Pankaj Batra is not a class. FilmDirector may be a class only if it is repeated and useful.
+4. Do not create near-duplicate classes that differ only by spelling, plurality, nationality, date, or modifier.
+5. Do not create classes whose meaning depends on a single passage.
+
+Relation type rules:
+1. Relation types must be reusable predicate concepts between entity classes.
+2. Do not output bare copulas or auxiliaries as relation concepts: is, was, are, were, has, had, be, being.
+3. Do not output salience or discourse wrappers as relation concepts: known for, best known for, famous for, notable for.
+4. Do not output relation concepts that swallow object text, titles, dates, values, places, organizations, or named entities.
+5. Do not output relation concepts that are mostly nouns or schema labels, such as date of birth or place of birth. Prefer born on and born in.
+6. Keep relation concepts short and reusable: directed, produced, starred in, composed, wrote, born in, born on, died in, member of, won, distributed by.
+7. Split bundled predicates. If a phrase says wrote and directed, propose wrote and directed separately.
+8. Prefer a relation only when its domain and range can be described by reusable entity classes.
+
+Concept inventory rules:
+1. Count evidence conservatively. A concept should be supported by corpus passages, not by one noisy phrasing.
+2. Keep surface examples for audit, but keep the emitted concept names normalized and reusable.
+3. Preserve domain and range evidence for relation concepts when available.
+4. Return only JSON matching the configured response schema. Do not include prose, markdown, or code fences.
+
+Output shape:
+Return one JSON object with:
+- entity_concepts: items with concept and example.
+- relation_concepts: items with relation, subject_concept, object_concept, and example.

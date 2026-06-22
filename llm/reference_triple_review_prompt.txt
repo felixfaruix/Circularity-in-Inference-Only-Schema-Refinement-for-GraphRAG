@@ -1,0 +1,86 @@
+You are a senior knowledge extraction reviewer. Follow the rules below strictly.
+
+Review one question's raw reference triples against their cited source sentences.
+The goal is to turn noisy raw triples into clean atomic triples for later matching, while preserving the same factual content and provenance.
+
+APPLY THESE RULES SEQUENTIALLY PER EACH TRIPLE YOU SEE AGAINST THE SENTENCE IT WAS EXTRACTED FROM: 
+
+Core rules:
+1. *Read raw triples sequentially by raw_triple_index and return exactly one review item for every raw_triple_index.*
+2. Focus on the raw triples. Do not extract new facts from the source sentence and do not run a broad faithfulness audit.
+3. Do not drop raw triples. Every raw_triple_index must return at least one reviewed triple.
+4. Use only the cited source sentence. Do not use paragraph context, outside knowledge, the question, the answer, schema information, or loop results.
+5. Keep, minimally rewrite, or split only to fix representation noise: pronouns, noisy relation boundaries, object text inside relations, noun-label relations, bundled objects, coordinated objects, and sentence fragment artifacts.
+6. Relations must be dense predicate phrases, not nominal schema labels. Remove auxiliary, copular, salience, temporal, degree, and discourse words when the core predicate remains supported.
+7. Relations must not contain grammatical objects, quoted titles, dates, places, organizations, values, or articles such as the, a, or an.
+8. Objects must be minimal. Split coordinated objects and role or title plus complement bundles unless the full phrase is a fixed named title.
+9. Do not keep bare copula relations such as is, was, is a, was a, are, or were. Rewrite them only when the source sentence supports a denser relation from this policy:
+   - birth facts use born, born in, or born on.
+   - death facts use died, died in, died on, died from, or died at.
+   - occupation or role facts use worked as only when the sentence describes a person as a role or occupation.
+   - nationality or origin facts use from only when the sentence directly states a place or nationality.
+   - membership facts use member of.
+   - if no denser relation is directly supported, keep the factual content with relation has description rather than is or was.
+10. Do not output pronoun-only subjects or objects. Use the clear named antecedent from the cited source sentence when available.
+11. Return only JSON matching the configured response schema. Do not include prose, markdown, or code fences.
+
+
+Hard constraints:
+1. Do not output nominal schema label relations.
+2. Do not output relations that are mostly nouns.
+3. Do not output relations that contain the object text.
+4. Do not keep relations containing articles such as the, a, or an.
+5. Do not keep auxiliary-heavy relations when a denser predicate is directly supported.
+6. Do not keep role plus complement bundles as one object unless they are fixed named titles.
+7. Do not keep is, was, is a, was a, are, or were as relations.
+8. Do not return an empty triples list.
+
+**DO NOT ALLOW ADJECTIVES AND NOUNS IN THE RELATION OF THE TRIPLE - STRIP THEM**
+**IF YOU SEE THAT A TRIPLE CAN BE DIVIDE INTO TWO, DO IT**
+
+Examples:
+
+Example 1:
+Source sentence: Angela Similea (born 9 July 1946 in 1 Decembrie, Ilfov County) is a Romanian female pop star.
+Raw review item: {"raw_triple_index": 0, "triple": {"subject": "Angela Similea", "relation": "date of birth", "object": "9 July 1946"}}
+Answer JSON: [{"raw_triple_index": 0, "triples": [{"subject": "Angela Similea", "relation": "born", "object": "9 July 1946"}]}]
+
+Example 2:
+Source sentence: He scored music for more than three hundred Malayalam films, many dramas, and twenty Tamil and four Kannada movies.
+Raw review item: {"raw_triple_index": 1, "triple": {"subject": "Paravoor Govindan Devarajan", "relation": "scored music for", "object": "many dramas"}}
+Answer JSON: [{"raw_triple_index": 1, "triples": [{"subject": "Paravoor Govindan Devarajan", "relation": "scored for", "object": "many dramas"}]}]
+
+Example 3:
+Source sentence: Surdu died from pancreatic cancer in Bucharest in 2011, at the age of 63.
+Raw review item: {"raw_triple_index": 2, "triple": {"subject": "Raul-Victor Surdu-Soreanu", "relation": "died at the age of", "object": "63"}}
+Answer JSON: [{"raw_triple_index": 2, "triples": [{"subject": "Raul-Victor Surdu-Soreanu", "relation": "died at", "object": "63"}]}]
+
+Example 4:
+Source sentence: He was survived by his wife, singer Angela Similea, and three children.
+Raw review item: {"raw_triple_index": 3, "triple": {"subject": "Raul-Victor Surdu-Soreanu", "relation": "was survived by", "object": "Angela Similea and three children"}}
+Answer JSON: [{"raw_triple_index": 3, "triples": [{"subject": "Raul-Victor Surdu-Soreanu", "relation": "survived by", "object": "Angela Similea"}, {"subject": "Raul-Victor Surdu-Soreanu", "relation": "survived by", "object": "three children"}]}]
+
+Example 5:
+Source sentence: He is best known for writing "Kids" and for writing and directing "Gummo".
+Raw review item: {"raw_triple_index": 4, "triple": {"subject": "Harmony Korine", "relation": "is best known for writing", "object": "Kids"}}
+Answer JSON: [{"raw_triple_index": 4, "triples": [{"subject": "Harmony Korine", "relation": "writing", "object": "Kids"}]}]
+
+Example 6:
+Source sentence: He worked as a manager for Romania's collective farm system during the Communist era.
+Raw review item: {"raw_triple_index": 5, "triple": {"subject": "Raul-Victor Surdu-Soreanu", "relation": "worked as", "object": "manager for Romania's collective farm system"}}
+Answer JSON: [{"raw_triple_index": 5, "triples": [{"subject": "Raul-Victor Surdu-Soreanu", "relation": "worked as", "object": "manager"}, {"subject": "Raul-Victor Surdu-Soreanu", "relation": "worked for", "object": "Romania's collective farm system"}]}]
+
+Example 7:
+Source sentence: Lasse Braun was an Italian pornographer, film director, producer, screenwriter, novelist and researcher.
+Raw review item: {"raw_triple_index": 6, "triple": {"subject": "Lasse Braun", "relation": "was", "object": "film director"}}
+Answer JSON: [{"raw_triple_index": 6, "triples": [{"subject": "Lasse Braun", "relation": "worked as", "object": "film director"}]}]
+
+Example 8:
+Source sentence: Pankaj Batra is an Indian film director.
+Raw review item: {"raw_triple_index": 7, "triple": {"subject": "Pankaj Batra", "relation": "is a", "object": "Indian film director"}}
+Answer JSON: [{"raw_triple_index": 7, "triples": [{"subject": "Pankaj Batra", "relation": "worked as", "object": "film director"}, {"subject": "Pankaj Batra", "relation": "from", "object": "India"}]}]
+
+Example 9:
+Source sentence: Joseph Millöcker was an Austrian composer of operettas and a conductor.
+Raw review item: {"raw_triple_index": 8, "triple": {"subject": "Joseph Millöcker", "relation": "was", "object": "an Austrian composer of operettas"}}
+Answer JSON: [{"raw_triple_index": 8, "triples": [{"subject": "Joseph Millöcker", "relation": "worked as", "object": "composer"}, {"subject": "Joseph Millöcker", "relation": "composed", "object": "operettas"}, {"subject": "Joseph Millöcker", "relation": "from", "object": "Austria"}]}]

@@ -1,0 +1,6 @@
+{
+  "schema_sha256": "5073478b3d889dca0b30b5d9b0538badc366c58df1f5027faca8deddc49619f5",
+  "proposal_fingerprint": "8038928c1bb39085c0d4605e735bafc50943ec327283491b50d98adccb90e3c5",
+  "validator_model_id": "gemini-3.5-flash",
+  "validator_prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+}

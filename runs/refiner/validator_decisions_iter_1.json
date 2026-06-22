@@ -1,0 +1,65 @@
+[
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": true,
+    "reason": null,
+    "detail": null,
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": false,
+    "reason": "near_duplicate",
+    "detail": "relation has_nationality already exists",
+    "prompt_sha256": null
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": false,
+    "reason": "near_duplicate",
+    "detail": "The proposed relation 'Person nationality Country' is functionally identical to the existing relation 'Person has_nationality Country' in the schema.",
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": false,
+    "reason": "near_duplicate",
+    "detail": "The proposed relation 'Person citizen_of Country' is functionally redundant with the existing relation 'Person has_nationality Country'.",
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": false,
+    "reason": "near_duplicate",
+    "detail": "relation has_nationality already exists",
+    "prompt_sha256": null
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": false,
+    "reason": "near_duplicate",
+    "detail": "relation has_nationality already exists",
+    "prompt_sha256": null
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": false,
+    "reason": "near_duplicate",
+    "detail": "relation has_nationality already exists",
+    "prompt_sha256": null
+  },
+  {
+    "edit_kind": "add_relation_type",
+    "accepted": false,
+    "reason": "near_duplicate",
+    "detail": "The proposed relation 'Person nationality Country' is functionally redundant with the existing relation 'Person has_nationality Country'.",
+    "prompt_sha256": "b367ee677f2285beb50c002c6ef27e77399d1497e7f69be73cde48d12498a3ed"
+  }
+]

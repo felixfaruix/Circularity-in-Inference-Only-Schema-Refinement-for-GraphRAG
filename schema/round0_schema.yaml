@@ -1,0 +1,390 @@
+{
+  "id": "https://example.org/schema-loop-graphrag/round0",
+  "name": "round0_schema",
+  "default_range": "string",
+  "classes": {
+    "Album": {
+      "description": "Round 0 class induced from corpus concept: album"
+    },
+    "Award": {
+      "description": "Round 0 class induced from corpus concept: award"
+    },
+    "Book": {
+      "description": "Round 0 class induced from corpus concept: book"
+    },
+    "Building": {
+      "description": "Round 0 class induced from corpus concept: building"
+    },
+    "Character": {
+      "description": "Round 0 class induced from corpus concept: character"
+    },
+    "Date": {
+      "description": "Round 0 class induced from corpus concept: date"
+    },
+    "EducationalInstitution": {
+      "description": "Round 0 class induced from corpus concept: educationalinstitution"
+    },
+    "Event": {
+      "description": "Round 0 class induced from corpus concept: event"
+    },
+    "Family": {
+      "description": "Round 0 class induced from corpus concept: family"
+    },
+    "Film": {
+      "description": "Round 0 class induced from corpus concept: film"
+    },
+    "Genre": {
+      "description": "Round 0 class induced from corpus concept: genre"
+    },
+    "Instrument": {
+      "description": "Round 0 class induced from corpus concept: instrument"
+    },
+    "Invention": {
+      "description": "Round 0 class induced from corpus concept: invention"
+    },
+    "Language": {
+      "description": "Round 0 class induced from corpus concept: language"
+    },
+    "Location": {
+      "description": "Round 0 class induced from corpus concept: location"
+    },
+    "MusicGroup": {
+      "description": "Round 0 class induced from corpus concept: musicgroup"
+    },
+    "Organization": {
+      "description": "Round 0 class induced from corpus concept: organization"
+    },
+    "Person": {
+      "description": "Round 0 class induced from corpus concept: person"
+    },
+    "Play": {
+      "description": "Round 0 class induced from corpus concept: play"
+    },
+    "PoliticalParty": {
+      "description": "Round 0 class induced from corpus concept: politicalparty"
+    },
+    "Publication": {
+      "description": "Round 0 class induced from corpus concept: publication"
+    },
+    "Role": {
+      "description": "Round 0 class induced from corpus concept: role"
+    },
+    "Song": {
+      "description": "Round 0 class induced from corpus concept: song"
+    },
+    "SportsTeam": {
+      "description": "Round 0 class induced from corpus concept: sportsteam"
+    },
+    "TelevisionSeries": {
+      "description": "Round 0 class induced from corpus concept: televisionseries"
+    },
+    "VideoGame": {
+      "description": "Round 0 class induced from corpus concept: videogame"
+    },
+    "Work": {
+      "description": "Round 0 class induced from corpus concept: work"
+    }
+  },
+  "slots": {
+    "acted_in": {
+      "description": "Round 0 relation induced from corpus concept: acted in",
+      "domain": "Person",
+      "range": "Film"
+    },
+    "acted_in__film__person": {
+      "description": "Round 0 relation induced from corpus concept: acted in",
+      "domain": "Film",
+      "range": "Person"
+    },
+    "adapted_from": {
+      "description": "Round 0 relation induced from corpus concept: adapted from",
+      "domain": "Film",
+      "range": "Book"
+    },
+    "adapted_from__film__film": {
+      "description": "Round 0 relation induced from corpus concept: adapted from",
+      "domain": "Film",
+      "range": "Film"
+    },
+    "adapted_from__film__play": {
+      "description": "Round 0 relation induced from corpus concept: adapted from",
+      "domain": "Film",
+      "range": "Play"
+    },
+    "adapted_from__film__work": {
+      "description": "Round 0 relation induced from corpus concept: adapted from",
+      "domain": "Film",
+      "range": "Work"
+    },
+    "born_in": {
+      "description": "Round 0 relation induced from corpus concept: born in",
+      "domain": "Person",
+      "range": "Location"
+    },
+    "child_of": {
+      "description": "Round 0 relation induced from corpus concept: child of",
+      "domain": "Person",
+      "range": "Person"
+    },
+    "collaborated_with": {
+      "description": "Round 0 relation induced from corpus concept: collaborated with",
+      "domain": "Person",
+      "range": "Person"
+    },
+    "composed": {
+      "description": "Round 0 relation induced from corpus concept: composed",
+      "domain": "Person",
+      "range": "Song"
+    },
+    "composed__person__film": {
+      "description": "Round 0 relation induced from corpus concept: composed",
+      "domain": "Person",
+      "range": "Film"
+    },
+    "composed__person__work": {
+      "description": "Round 0 relation induced from corpus concept: composed",
+      "domain": "Person",
+      "range": "Work"
+    },
+    "died_in": {
+      "description": "Round 0 relation induced from corpus concept: died in",
+      "domain": "Person",
+      "range": "Location"
+    },
+    "directed": {
+      "description": "Round 0 relation induced from corpus concept: directed",
+      "domain": "Person",
+      "range": "Film"
+    },
+    "directed_by__film__person": {
+      "description": "Round 0 relation induced from corpus concept: directed by",
+      "domain": "Film",
+      "range": "Person"
+    },
+    "educated_at": {
+      "description": "Round 0 relation induced from corpus concept: educated at",
+      "domain": "Person",
+      "range": "Organization"
+    },
+    "educated_at__person__educationalinstitution": {
+      "description": "Round 0 relation induced from corpus concept: educated at",
+      "domain": "Person",
+      "range": "EducationalInstitution"
+    },
+    "employed_by": {
+      "description": "Round 0 relation induced from corpus concept: employed by",
+      "domain": "Person",
+      "range": "Organization"
+    },
+    "featured_in": {
+      "description": "Round 0 relation induced from corpus concept: featured in",
+      "domain": "Song",
+      "range": "Album"
+    },
+    "featured_in__film__event": {
+      "description": "Round 0 relation induced from corpus concept: featured in",
+      "domain": "Film",
+      "range": "Event"
+    },
+    "featured_in__song__film": {
+      "description": "Round 0 relation induced from corpus concept: featured in",
+      "domain": "Song",
+      "range": "Film"
+    },
+    "filmed_in": {
+      "description": "Round 0 relation induced from corpus concept: filmed in",
+      "domain": "Film",
+      "range": "Location"
+    },
+    "founded_by": {
+      "description": "Round 0 relation induced from corpus concept: founded by",
+      "domain": "Person",
+      "range": "Organization"
+    },
+    "located_in": {
+      "description": "Round 0 relation induced from corpus concept: located in",
+      "domain": "Organization",
+      "range": "Location"
+    },
+    "member_of": {
+      "description": "Round 0 relation induced from corpus concept: member of",
+      "domain": "Person",
+      "range": "Organization"
+    },
+    "member_of__film__event": {
+      "description": "Round 0 relation induced from corpus concept: member of",
+      "domain": "Film",
+      "range": "Event"
+    },
+    "member_of__person__event": {
+      "description": "Round 0 relation induced from corpus concept: member of",
+      "domain": "Person",
+      "range": "Event"
+    },
+    "member_of__person__family": {
+      "description": "Round 0 relation induced from corpus concept: member of",
+      "domain": "Person",
+      "range": "Family"
+    },
+    "member_of__person__musicgroup": {
+      "description": "Round 0 relation induced from corpus concept: member of",
+      "domain": "Person",
+      "range": "MusicGroup"
+    },
+    "mentored_by": {
+      "description": "Round 0 relation induced from corpus concept: mentored by",
+      "domain": "Person",
+      "range": "Person"
+    },
+    "parent_of": {
+      "description": "Round 0 relation induced from corpus concept: parent of",
+      "domain": "Person",
+      "range": "Person"
+    },
+    "performed": {
+      "description": "Round 0 relation induced from corpus concept: performed",
+      "domain": "Person",
+      "range": "Song"
+    },
+    "performed_by__song__musicgroup": {
+      "description": "Round 0 relation induced from corpus concept: performed by",
+      "domain": "Song",
+      "range": "MusicGroup"
+    },
+    "performed_by__song__person": {
+      "description": "Round 0 relation induced from corpus concept: performed by",
+      "domain": "Song",
+      "range": "Person"
+    },
+    "played_for": {
+      "description": "Round 0 relation induced from corpus concept: played for",
+      "domain": "Person",
+      "range": "Organization"
+    },
+    "played_for__person__sportsteam": {
+      "description": "Round 0 relation induced from corpus concept: played for",
+      "domain": "Person",
+      "range": "SportsTeam"
+    },
+    "produced": {
+      "description": "Round 0 relation induced from corpus concept: produced",
+      "domain": "Person",
+      "range": "Film"
+    },
+    "produced__organization__film": {
+      "description": "Round 0 relation induced from corpus concept: produced",
+      "domain": "Organization",
+      "range": "Film"
+    },
+    "produced__person__song": {
+      "description": "Round 0 relation induced from corpus concept: produced",
+      "domain": "Person",
+      "range": "Song"
+    },
+    "produced_by__film__organization": {
+      "description": "Round 0 relation induced from corpus concept: produced by",
+      "domain": "Film",
+      "range": "Organization"
+    },
+    "produced_by__film__person": {
+      "description": "Round 0 relation induced from corpus concept: produced by",
+      "domain": "Film",
+      "range": "Person"
+    },
+    "released__person__album": {
+      "description": "Round 0 relation induced from corpus concept: released",
+      "domain": "Person",
+      "range": "Album"
+    },
+    "released_by": {
+      "description": "Round 0 relation induced from corpus concept: released by",
+      "domain": "Film",
+      "range": "Organization"
+    },
+    "released_by__album__organization": {
+      "description": "Round 0 relation induced from corpus concept: released by",
+      "domain": "Album",
+      "range": "Organization"
+    },
+    "released_by__song__album": {
+      "description": "Round 0 relation induced from corpus concept: released by",
+      "domain": "Song",
+      "range": "Album"
+    },
+    "resides_in": {
+      "description": "Round 0 relation induced from corpus concept: resides in",
+      "domain": "Person",
+      "range": "Location"
+    },
+    "sequel_to": {
+      "description": "Round 0 relation induced from corpus concept: sequel to",
+      "domain": "Film",
+      "range": "Film"
+    },
+    "sequel_to__person__person": {
+      "description": "Round 0 relation induced from corpus concept: sequel to",
+      "domain": "Person",
+      "range": "Person"
+    },
+    "sibling_of": {
+      "description": "Round 0 relation induced from corpus concept: sibling of",
+      "domain": "Person",
+      "range": "Person"
+    },
+    "spouse_of": {
+      "description": "Round 0 relation induced from corpus concept: spouse of",
+      "domain": "Person",
+      "range": "Person"
+    },
+    "track_on": {
+      "description": "Round 0 relation induced from corpus concept: track on",
+      "domain": "Song",
+      "range": "Album"
+    },
+    "won": {
+      "description": "Round 0 relation induced from corpus concept: won",
+      "domain": "Person",
+      "range": "Award"
+    },
+    "won__film__award": {
+      "description": "Round 0 relation induced from corpus concept: won",
+      "domain": "Film",
+      "range": "Award"
+    },
+    "written_by__book__person": {
+      "description": "Round 0 relation induced from corpus concept: written by",
+      "domain": "Book",
+      "range": "Person"
+    },
+    "written_by__film__person": {
+      "description": "Round 0 relation induced from corpus concept: written by",
+      "domain": "Film",
+      "range": "Person"
+    },
+    "written_by__song__person": {
+      "description": "Round 0 relation induced from corpus concept: written by",
+      "domain": "Song",
+      "range": "Person"
+    },
+    "wrote": {
+      "description": "Round 0 relation induced from corpus concept: wrote",
+      "domain": "Person",
+      "range": "Film"
+    },
+    "wrote__person__book": {
+      "description": "Round 0 relation induced from corpus concept: wrote",
+      "domain": "Person",
+      "range": "Book"
+    },
+    "wrote__person__song": {
+      "description": "Round 0 relation induced from corpus concept: wrote",
+      "domain": "Person",
+      "range": "Song"
+    },
+    "wrote__person__work": {
+      "description": "Round 0 relation induced from corpus concept: wrote",
+      "domain": "Person",
+      "range": "Work"
+    }
+  }
+}
