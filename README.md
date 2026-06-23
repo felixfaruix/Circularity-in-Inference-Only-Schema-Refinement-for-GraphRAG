@@ -1,4 +1,4 @@
-# Circularity in Inference Only Schema Refinement for GraphRAG
+# Circularity in a Closed-loop Inference-only Schema Refinement for GraphRAG
 
 This repository holds the code for a study of one system. The system is an inference only closed loop that refines a schema for GraphRAG. A schema is induced once from the corpus. A knowledge graph is built under that schema. A fixed HippoRAG 2 retriever then answers multi hop questions over the graph. The questions it gets wrong drive edits to the schema. No model weights change. The schema is the only thing that changes from one iteration to the next.
 
