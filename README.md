@@ -31,13 +31,17 @@ The loop had useful schema signal at the start. The first snapshot produced most
 
 ### Coverage severity across snapshots
 
-![Raw and path weighted reference triple severity across snapshots](assets/raw_vs_path_severity.png)
+<p align="center">
+  <img src="assets/raw_vs_path_severity.png" alt="Raw and path weighted reference triple severity across snapshots" width="500">
+</p>
 
 Raw severity weights every needed triple equally. Path weighted severity focuses on the triples that lie on the reasoning path the question needs. Both fall after the first refinement and then level off, and the path weighted line falls further. The loop helps more on the triples closest to the reasoning path than on the full reference set.
 
 ### How triples move between states
 
-<img src="assets/transition_matrix.png" alt="Endpoint transition matrix from Round 0 to Iteration 3" width="500">
+<p align="center">
+  <img src="assets/transition_matrix.png" alt="Endpoint transition matrix from Round 0 to Iteration 3" width="500">
+</p>
 
 The matrix reads Round 0 against Iteration 3. The graph gained 2386 matched triples against 145 regressions. Most of the new matches landed in the matched but unreachable state, plus 1276, rather than the matched and reachable state, plus 965. New edges entered the graph, but their source passages mostly did not start reaching the reader.
 
