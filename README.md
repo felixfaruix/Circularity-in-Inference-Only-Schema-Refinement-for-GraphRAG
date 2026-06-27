@@ -37,7 +37,7 @@ Raw severity weights every needed triple equally. Path weighted severity focuses
 
 ### How triples move between states
 
-![Endpoint transition matrix from Round 0 to Iteration 3](assets/transition_matrix.png)
+<img src="assets/transition_matrix.png" alt="Endpoint transition matrix from Round 0 to Iteration 3" width="500">
 
 The matrix reads Round 0 against Iteration 3. The graph gained 2386 matched triples against 145 regressions. Most of the new matches landed in the matched but unreachable state, plus 1276, rather than the matched and reachable state, plus 965. New edges entered the graph, but their source passages mostly did not start reaching the reader.
 
